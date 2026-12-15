@@ -2,6 +2,19 @@
 require __DIR__ . '/../app/lib.php';
 need();
 $u = user();
+$bisaUbah = in_array($u['role'], ['admin', 'operator'], true);
+
+if ($_SERVER['REQUEST_METHOD'] === 'POST' && $bisaUbah) {
+    $id = (int)($_POST['id_pesanan'] ?? 0);
+    $statusBaru = $_POST['status_baru'] ?? '';
+    if ($id > 0 && in_array($statusBaru, ['Diproses', 'Dikirim', 'Selesai', 'Dibatalkan'], true)) {
+        $upd = db()->prepare('UPDATE pesanan SET status = ? WHERE id_pesanan = ?');
+        $upd->execute([$statusBaru, $id]);
+    }
+    header('Location: ?' . http_build_query($_GET));
+    exit;
+}
+
 $st = $_GET['status'] ?? ''; $dari = $_GET['dari'] ?? ''; $smp = $_GET['sampai'] ?? ''; $kode = trim($_GET['kode'] ?? '');
 $hal = max(1, (int)($_GET['p'] ?? 1)); $per = 25;
 $w = []; $b = [];
@@ -20,8 +33,18 @@ foreach (['' => 'Semua status', 'Diproses' => 'Diproses', 'Dikirim' => 'Dikirim'
     echo '<option value="' . $k . '"' . ($k === $st ? ' selected' : '') . '>' . $l . '</option>';
 echo '</select> Dari <input type="date" name="dari" value="' . h($dari) . '"> Sampai <input type="date" name="sampai" value="' . h($smp) . '"> <input name="kode" placeholder="Kode (INV...)" value="' . h($kode) . '"><button>Cari</button></form>';
 echo '<table><tr><th>Kode</th><th>Pelanggan</th><th>Buku</th><th>Tanggal</th><th>Jml</th><th>Total</th><th>Status</th></tr>';
-foreach ($rows as $r)
-    echo '<tr><td>' . h($r['kode_pesanan']) . '</td><td>' . h($r['nama']) . '</td><td>' . h($r['judul']) . '</td><td>' . h($r['tanggal_pesan']) . '</td><td>' . h($r['jumlah']) . '</td><td>' . number_format($r['total_harga'], 0, ',', '.') . '</td><td>' . h($r['status']) . '</td></tr>';
+foreach ($rows as $r) {
+    echo '<tr><td>' . h($r['kode_pesanan']) . '</td><td>' . h($r['nama']) . '</td><td>' . h($r['judul']) . '</td><td>' . h($r['tanggal_pesan']) . '</td><td>' . h($r['jumlah']) . '</td><td>' . number_format($r['total_harga'], 0, ',', '.') . '</td><td>';
+    if ($bisaUbah) {
+        echo '<form method="post" style="display:inline"><input type="hidden" name="id_pesanan" value="' . (int)$r['id_pesanan'] . '"><select name="status_baru">';
+        foreach (['Diproses', 'Dikirim', 'Selesai', 'Dibatalkan'] as $opt)
+            echo '<option value="' . $opt . '"' . ($opt === $r['status'] ? ' selected' : '') . '>' . $opt . '</option>';
+        echo '</select> <button>Ubah</button></form>';
+    } else {
+        echo h($r['status']);
+    }
+    echo '</td></tr>';
+}
 echo '</table><p>Halaman ' . $hal;
 if ($hal > 1) echo ' <a href="?' . h(http_build_query(array_merge($_GET, ['p' => $hal - 1]))) . '">&laquo; Sebelumnya</a>';
 if ($ada) echo ' <a href="?' . h(http_build_query(array_merge($_GET, ['p' => $hal + 1]))) . '">Berikutnya &raquo;</a>';
