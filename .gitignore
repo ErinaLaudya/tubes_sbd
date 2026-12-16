@@ -1,1 +1,3 @@
-app/config.php
+.env
+backup/
+.DS_Store

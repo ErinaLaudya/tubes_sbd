@@ -1,0 +1,58 @@
+services:
+  mysql:
+    image: mysql:8.4
+    container_name: tokobuku-mysql
+    environment:
+      MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD}
+      MYSQL_DATABASE: tokobuku
+    ports:
+      - "3306:3306"
+    command: --innodb-buffer-pool-size=1G --max-connections=300
+    volumes:
+      - data_mysql:/var/lib/mysql
+      - ./backup:/backup
+    healthcheck:
+      test: ["CMD-SHELL", "mysqladmin ping -h127.0.0.1 -uroot -p$$MYSQL_ROOT_PASSWORD --silent"]
+      interval: 5s
+      timeout: 5s
+      retries: 30
+
+  app:
+    build: .
+    container_name: tokobuku-app
+    ports:
+      - "8080:80"
+    environment:
+      DB_HOST: mysql
+      DB_NAME: tokobuku
+      DB_USER: app_toko
+      DB_PASS: ${APP_DB_PASS}
+      KUNCI_AES: ${KUNCI_AES}
+    volumes:
+      - .:/var/www/proyek
+    depends_on:
+      mysql:
+        condition: service_healthy
+
+  # Hanya untuk demo SQL Injection (Tahap 6): docker compose --profile demo up -d demo
+  demo:
+    build: .
+    container_name: tokobuku-demo
+    profiles: ["demo"]
+    ports:
+      - "8081:80"
+    environment:
+      APACHE_DOCUMENT_ROOT: /var/www/proyek/demo_sqli
+      DB_HOST: mysql
+      DB_NAME: tokobuku
+      DB_USER: app_toko
+      DB_PASS: ${APP_DB_PASS}
+      KUNCI_AES: ${KUNCI_AES}
+    volumes:
+      - .:/var/www/proyek
+    depends_on:
+      mysql:
+        condition: service_healthy
+
+volumes:
+  data_mysql:

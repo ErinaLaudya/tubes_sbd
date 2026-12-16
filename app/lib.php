@@ -1,5 +1,8 @@
 <?php
-if (PHP_SAPI !== 'cli') session_start();
+if (PHP_SAPI !== 'cli') {
+    session_set_cookie_params(['httponly' => true, 'samesite' => 'Lax']);
+    session_start();
+}
 
 function db(): PDO {
     static $p = null;
@@ -17,6 +20,13 @@ function db(): PDO {
         );
     }
     return $p;
+}
+
+// kunci enkripsi AES untuk kolom sensitif (no_hp). Diambil dari environment variable, TIDAK ditulis di kode.
+function kunci(): string {
+    $k = (require __DIR__ . '/config.php')['kunci_aes'] ?? '';
+    if (strlen($k) < 16) { http_response_code(500); exit('KUNCI_AES belum diatur (min. 16 karakter)'); }
+    return $k;
 }
 
 function h($s) { return htmlspecialchars((string)$s, ENT_QUOTES, 'UTF-8'); }
@@ -45,6 +55,7 @@ function head($j) {
         ['crud.php?t=pelanggan', 'Pelanggan', ['admin']],
         ['pesanan.php', 'Pesanan', 0],
         ['checkout.php', 'Checkout', ['admin', 'operator', 'pelanggan']],
+        ['profil.php', 'Profil', ['pelanggan']],
         ['laporan.php', 'Laporan', ['admin', 'manajer']],
     ];
 

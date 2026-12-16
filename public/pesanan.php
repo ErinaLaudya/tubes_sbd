@@ -5,6 +5,7 @@ $u = user();
 $bisaUbah = in_array($u['role'], ['admin', 'operator'], true);
 
 if ($_SERVER['REQUEST_METHOD'] === 'POST' && $bisaUbah) {
+    chk();
     $id = (int)($_POST['id_pesanan'] ?? 0);
     $statusBaru = $_POST['status_baru'] ?? '';
     if ($id > 0 && in_array($statusBaru, ['Diproses', 'Dikirim', 'Selesai', 'Dibatalkan'], true)) {
@@ -36,7 +37,7 @@ echo '<table><tr><th>Kode</th><th>Pelanggan</th><th>Buku</th><th>Tanggal</th><th
 foreach ($rows as $r) {
     echo '<tr><td>' . h($r['kode_pesanan']) . '</td><td>' . h($r['nama']) . '</td><td>' . h($r['judul']) . '</td><td>' . h($r['tanggal_pesan']) . '</td><td>' . h($r['jumlah']) . '</td><td>' . number_format($r['total_harga'], 0, ',', '.') . '</td><td>';
     if ($bisaUbah) {
-        echo '<form method="post" style="display:inline"><input type="hidden" name="id_pesanan" value="' . (int)$r['id_pesanan'] . '"><select name="status_baru">';
+        echo '<form method="post" style="display:inline">' . tok() . '<input type="hidden" name="id_pesanan" value="' . (int)$r['id_pesanan'] . '"><select name="status_baru">';
         foreach (['Diproses', 'Dikirim', 'Selesai', 'Dibatalkan'] as $opt)
             echo '<option value="' . $opt . '"' . ($opt === $r['status'] ? ' selected' : '') . '>' . $opt . '</option>';
         echo '</select> <button>Ubah</button></form>';
