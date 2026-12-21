@@ -24,6 +24,7 @@ if ($st !== '') { $w[] = 'p.status=?'; $b[] = $st; }
 if ($dari !== '') { $w[] = 'p.tanggal_pesan>=?'; $b[] = $dari; }
 if ($smp !== '') { $w[] = 'p.tanggal_pesan<=?'; $b[] = $smp; }
 if ($kode !== '') { $w[] = 'p.kode_pesanan LIKE ?'; $b[] = $kode . '%'; }
+
 // Tahap 4: deferred join. Cari dulu 26 id di index (murah, tanpa JOIN), baru ambil detail untuk 26 baris itu saja.
 // Tanpa ini, OFFSET besar membuat MySQL melakukan JOIN untuk ratusan ribu baris yang dibuang.
 $sql = 'SELECT p.id_pesanan,p.kode_pesanan,c.nama,bk.judul,p.tanggal_pesan,p.jumlah,p.total_harga,p.status'
