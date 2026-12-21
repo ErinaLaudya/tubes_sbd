@@ -133,7 +133,7 @@ $(document).ready(function() {
         widgets: ['zebra']
     });
 
-    var data = {"OkPercent": 89.61748633879782, "KoPercent": 10.382513661202186};
+    var data = {"OkPercent": 100.0, "KoPercent": 0.0};
     var dataset = [
         {
             "label" : "FAIL",
@@ -173,7 +173,7 @@ $(document).ready(function() {
     });
 
     // Creates APDEX table
-    createTable($("#apdexTable"), {"supportsControllersDiscrimination": true, "overall": {"data": [0.8806921675774135, 500, 1500, "Total"], "isController": false}, "titles": ["Apdex", "T (Toleration threshold)", "F (Frustration threshold)", "Label"], "items": [{"data": [0.995702005730659, 500, 1500, "Cari Pesanan"], "isController": false}, {"data": [0.0, 500, 1500, "Checkout"], "isController": false}, {"data": [0.9757281553398058, 500, 1500, "Laporan Omzet"], "isController": false}, {"data": [0.8, 500, 1500, "Login"], "isController": false}, {"data": [0.0, 500, 1500, "Buka Checkout"], "isController": false}, {"data": [0.95, 500, 1500, "Buka Login"], "isController": false}, {"data": [0.9, 500, 1500, "Login-0"], "isController": false}, {"data": [0.9, 500, 1500, "Login-1"], "isController": false}]}, function(index, item){
+    createTable($("#apdexTable"), {"supportsControllersDiscrimination": true, "overall": {"data": [1.0, 500, 1500, "Total"], "isController": false}, "titles": ["Apdex", "T (Toleration threshold)", "F (Frustration threshold)", "Label"], "items": [{"data": [1.0, 500, 1500, "Cari Pesanan"], "isController": false}, {"data": [1.0, 500, 1500, "Checkout"], "isController": false}, {"data": [1.0, 500, 1500, "Login"], "isController": false}, {"data": [1.0, 500, 1500, "Buka Checkout"], "isController": false}, {"data": [1.0, 500, 1500, "Buka Login"], "isController": false}, {"data": [1.0, 500, 1500, "Login-0"], "isController": false}, {"data": [1.0, 500, 1500, "Login-1"], "isController": false}]}, function(index, item){
         switch(index){
             case 0:
                 item = item.toFixed(3);
@@ -187,7 +187,7 @@ $(document).ready(function() {
     }, [[0, 0]], 3);
 
     // Create statistics table
-    createTable($("#statisticsTable"), {"supportsControllersDiscrimination": true, "overall": {"data": ["Total", 549, 57, 10.382513661202186, 51.32240437158468, 5, 2626, 11.0, 31.0, 62.0, 2113.0, 4.663767032518944, 31.651514224383263, 0.9402346670163785], "isController": false}, "titles": ["Label", "#Samples", "FAIL", "Error %", "Average", "Min", "Max", "Median", "90th pct", "95th pct", "99th pct", "Transactions/s", "Received", "Sent"], "items": [{"data": ["Cari Pesanan", 349, 0, 0.0, 22.06876790830944, 9, 1289, 12.0, 29.0, 34.0, 273.5, 3.143521103925348, 29.4083042099764, 0.6075038196258399], "isController": false}, {"data": ["Checkout", 28, 28, 100.0, 60.67857142857143, 5, 1503, 7.0, 10.100000000000001, 831.5999999999958, 1503.0, 0.2634277596409856, 0.0753753257566492, 0.0882104464394916], "isController": false}, {"data": ["Laporan Omzet", 103, 0, 0.0, 55.009708737864074, 6, 2556, 7.0, 9.0, 12.599999999999994, 2524.039999999995, 0.8982610364013744, 3.108825305670382, 0.15438861563148623], "isController": false}, {"data": ["Login", 10, 0, 0.0, 574.0, 67, 2626, 78.5, 2611.1, 2626.0, 2626.0, 0.3711676935639522, 1.418157813543909, 0.18359027030287284], "isController": false}, {"data": ["Buka Checkout", 29, 29, 100.0, 7.000000000000001, 6, 15, 7.0, 8.0, 12.0, 15.0, 0.26736981855730935, 0.07650327816141761, 0.04621529090297242], "isController": false}, {"data": ["Buka Login", 10, 0, 0.0, 143.6, 6, 1280, 7.5, 1161.1000000000004, 1280.0, 1280.0, 0.38349440098174564, 0.44940750115048317, 0.047936800122718205], "isController": false}, {"data": ["Login-0", 10, 0, 0.0, 312.59999999999997, 60, 2469, 72.0, 2232.100000000001, 2469.0, 2469.0, 0.3712779386648845, 0.13741634643944456, 0.12055655723249424], "isController": false}, {"data": ["Login-1", 10, 0, 0.0, 260.40000000000003, 5, 2542, 6.5, 2289.000000000001, 2542.0, 2542.0, 0.37256436049327524, 1.2856017263701054, 0.06330683469319325], "isController": false}]}, function(index, item){
+    createTable($("#statisticsTable"), {"supportsControllersDiscrimination": true, "overall": {"data": ["Total", 514, 0, 0.0, 18.99805447470816, 5, 92, 12.0, 34.5, 43.25, 85.70000000000005, 4.373463119113055, 36.08674595784373, 0.9393868669539766], "isController": false}, "titles": ["Label", "#Samples", "FAIL", "Error %", "Average", "Min", "Max", "Median", "90th pct", "95th pct", "99th pct", "Transactions/s", "Received", "Sent"], "items": [{"data": ["Cari Pesanan", 358, 0, 0.0, 17.000000000000018, 9, 52, 12.0, 32.0, 34.0, 41.82000000000005, 3.1770542140340603, 34.81824946697816, 0.6139752253001783], "isController": false}, {"data": ["Checkout", 60, 0, 0.0, 25.966666666666665, 15, 59, 21.0, 38.0, 43.0, 59.0, 0.5330821923893633, 1.0323261596758861, 0.18527729714001404], "isController": false}, {"data": ["Login", 9, 0, 0.0, 80.33333333333331, 65, 92, 86.0, 92.0, 92.0, 92.0, 0.35935316430425235, 1.5672570622878816, 0.17706409712517468], "isController": false}, {"data": ["Buka Checkout", 60, 0, 0.0, 7.333333333333332, 5, 33, 6.0, 7.899999999999999, 8.0, 33.0, 0.5363176430627312, 1.0055955807426211, 0.09270334259971039], "isController": false}, {"data": ["Buka Login", 9, 0, 0.0, 26.555555555555557, 7, 65, 8.0, 65.0, 65.0, 65.0, 0.35678889990089196, 0.41811199207135774, 0.044598612487611496], "isController": false}, {"data": ["Login-0", 9, 0, 0.0, 72.99999999999999, 59, 82, 78.0, 82.0, 82.0, 82.0, 0.359439274731419, 0.13303465344063262, 0.11602993080793961], "isController": false}, {"data": ["Login-1", 9, 0, 0.0, 6.888888888888889, 5, 11, 7.0, 11.0, 11.0, 11.0, 0.3604902667627974, 1.4387926955659696, 0.06125518204758471], "isController": false}]}, function(index, item){
         switch(index){
             // Errors pct
             case 3:
@@ -217,7 +217,7 @@ $(document).ready(function() {
     }, [[0, 0]], 0, summaryTableHeader);
 
     // Create error table
-    createTable($("#errorsTable"), {"supportsControllersDiscrimination": false, "titles": ["Type of error", "Number of errors", "% in errors", "% in all samples"], "items": [{"data": ["403/Forbidden", 57, 100.0, 10.382513661202186], "isController": false}]}, function(index, item){
+    createTable($("#errorsTable"), {"supportsControllersDiscrimination": false, "titles": ["Type of error", "Number of errors", "% in errors", "% in all samples"], "items": []}, function(index, item){
         switch(index){
             case 2:
             case 3:
@@ -228,7 +228,7 @@ $(document).ready(function() {
     }, [[1, 1]]);
 
         // Create top5 errors by sampler
-    createTable($("#top5ErrorsBySamplerTable"), {"supportsControllersDiscrimination": false, "overall": {"data": ["Total", 549, 57, "403/Forbidden", 57, "", "", "", "", "", "", "", ""], "isController": false}, "titles": ["Sample", "#Samples", "#Errors", "Error", "#Errors", "Error", "#Errors", "Error", "#Errors", "Error", "#Errors", "Error", "#Errors"], "items": [{"data": [], "isController": false}, {"data": ["Checkout", 28, 28, "403/Forbidden", 28, "", "", "", "", "", "", "", ""], "isController": false}, {"data": [], "isController": false}, {"data": [], "isController": false}, {"data": ["Buka Checkout", 29, 29, "403/Forbidden", 29, "", "", "", "", "", "", "", ""], "isController": false}, {"data": [], "isController": false}, {"data": [], "isController": false}, {"data": [], "isController": false}]}, function(index, item){
+    createTable($("#top5ErrorsBySamplerTable"), {"supportsControllersDiscrimination": false, "overall": {"data": ["Total", 514, 0, "", "", "", "", "", "", "", "", "", ""], "isController": false}, "titles": ["Sample", "#Samples", "#Errors", "Error", "#Errors", "Error", "#Errors", "Error", "#Errors", "Error", "#Errors", "Error", "#Errors"], "items": [{"data": [], "isController": false}, {"data": [], "isController": false}, {"data": [], "isController": false}, {"data": [], "isController": false}, {"data": [], "isController": false}, {"data": [], "isController": false}, {"data": [], "isController": false}]}, function(index, item){
         return item;
     }, [[0, 0]], 0);
 

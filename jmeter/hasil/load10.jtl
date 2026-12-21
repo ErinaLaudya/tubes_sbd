@@ -1,718 +1,515 @@
 timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
-1797870145773,91,Buka Login,200,OK,Laporan 3-1,text,true,,1200,128,1,3,http://localhost:8000/login.php,89,0,43
-1797870146036,7,Buka Login,200,OK,Tulis 2-1,text,true,,1200,128,1,3,http://localhost:8000/login.php,6,0,3
-1797870147145,8,Buka Login,200,OK,Baca 1-1,text,true,,1200,128,1,3,http://localhost:8000/login.php,7,0,3
-1797870147342,113,Login,200,OK,Laporan 3-1,text,true,,3757,506,1,3,http://localhost:8000/index.php,100,0,8
-1797870147342,100,Login-0,302,Found,Laporan 3-1,text,true,,379,332,1,3,http://localhost:8000/login.php,100,0,8
-1797870147443,12,Login-1,200,OK,Laporan 3-1,text,true,,3378,174,1,3,http://localhost:8000/index.php,11,0,3
-1797870148753,2626,Login,200,OK,Baca 1-1,text,true,,3715,508,2,4,http://localhost:8000/index.php,84,0,3
-1797870148753,84,Login-0,302,Found,Baca 1-1,text,true,,379,334,2,4,http://localhost:8000/login.php,84,0,3
-1797870148837,2542,Login-1,200,OK,Baca 1-1,text,true,,3336,174,2,4,http://localhost:8000/index.php,2542,0,4
-1797870150099,1280,Buka Login,200,OK,Baca 1-2,text,true,,1200,128,2,4,http://localhost:8000/login.php,1280,0,3
-1797870148823,2556,Laporan Omzet,200,OK,Laporan 3-1,text,true,,3544,176,1,4,http://localhost:8000/laporan.php,2556,0,2
-1797870148910,2477,Login,200,OK,Tulis 2-1,text,true,,3757,506,1,4,http://localhost:8000/index.php,2469,0,3
-1797870148910,2469,Login-0,302,Found,Tulis 2-1,text,true,,379,332,1,4,http://localhost:8000/login.php,2469,0,3
-1797870151380,7,Login-1,200,OK,Tulis 2-1,text,true,,3378,174,1,4,http://localhost:8000/index.php,7,0,3
-1797870152463,28,Cari Pesanan,200,OK,Baca 1-1,text,true,,15376,198,2,4,http://localhost:8000/pesanan.php?id_pelanggan=3092&p=1,25,0,2
-1797870153158,11,Laporan Omzet,200,OK,Laporan 3-1,text,true,,3544,176,1,5,http://localhost:8000/laporan.php,10,0,3
-1797870153211,91,Login,200,OK,Baca 1-2,text,true,,4200,511,3,5,http://localhost:8000/index.php,84,0,3
-1797870153211,84,Login-0,302,Found,Baca 1-2,text,true,,379,337,3,5,http://localhost:8000/login.php,84,0,3
-1797870153296,6,Login-1,200,OK,Baca 1-2,text,true,,3821,174,3,5,http://localhost:8000/index.php,6,0,3
-1797870153313,15,Buka Checkout,403,Forbidden,Tulis 2-1,text,false,,293,177,1,5,http://localhost:8000/checkout.php,14,0,3
-1797870154178,14,Cari Pesanan,200,OK,Baca 1-1,text,true,,15376,198,3,5,http://localhost:8000/pesanan.php?id_pelanggan=5850&p=1,11,0,3
-1797870154433,8,Checkout,403,Forbidden,Tulis 2-1,text,false,"Test failed: code expected to equal /
-
-****** received  : [[[403]]]
-
-****** comparison: [[[200]]]
-
-/",293,343,1,5,http://localhost:8000/checkout.php,7,0,3
-1797870154634,7,Laporan Omzet,200,OK,Laporan 3-1,text,true,,3544,176,1,5,http://localhost:8000/laporan.php,6,0,3
-1797870155792,24,Cari Pesanan,200,OK,Baca 1-2,text,true,,5235,197,3,5,http://localhost:8000/pesanan.php?id_pelanggan=974&p=1,22,0,3
-1797870155850,7,Buka Login,200,OK,Baca 1-3,text,true,,1200,128,3,5,http://localhost:8000/login.php,6,0,2
-1797870156184,13,Cari Pesanan,200,OK,Baca 1-1,text,true,,15376,198,3,5,http://localhost:8000/pesanan.php?id_pelanggan=9072&p=1,10,0,3
-1797870156458,8,Laporan Omzet,200,OK,Laporan 3-1,text,true,,3544,176,1,5,http://localhost:8000/laporan.php,7,0,2
-1797870156892,7,Buka Checkout,403,Forbidden,Tulis 2-1,text,false,,293,177,1,5,http://localhost:8000/checkout.php,6,0,2
-1797870157432,10,Cari Pesanan,200,OK,Baca 1-1,text,true,,15376,198,4,6,http://localhost:8000/pesanan.php?id_pelanggan=9990&p=1,8,0,2
-1797870157967,12,Cari Pesanan,200,OK,Baca 1-2,text,true,,5236,198,4,6,http://localhost:8000/pesanan.php?id_pelanggan=6168&p=1,10,0,2
-1797870158302,7,Buka Login,200,OK,Baca 1-4,text,true,,1200,128,4,6,http://localhost:8000/login.php,6,0,2
-1797870158498,69,Login,200,OK,Baca 1-3,text,true,,3757,506,4,6,http://localhost:8000/index.php,60,0,3
-1797870158498,60,Login-0,302,Found,Baca 1-3,text,true,,379,332,4,6,http://localhost:8000/login.php,60,0,3
-1797870158559,8,Login-1,200,OK,Baca 1-3,text,true,,3378,174,4,6,http://localhost:8000/index.php,6,0,2
-1797870159114,7,Laporan Omzet,200,OK,Laporan 3-1,text,true,,3544,176,1,6,http://localhost:8000/laporan.php,6,0,3
-1797870159304,15,Cari Pesanan,200,OK,Baca 1-2,text,true,,5234,196,4,6,http://localhost:8000/pesanan.php?id_pelanggan=73&p=1,12,0,3
-1797870159544,7,Checkout,403,Forbidden,Tulis 2-1,text,false,"Test failed: code expected to equal /
-
-****** received  : [[[403]]]
-
-****** comparison: [[[200]]]
-
-/",293,343,1,7,http://localhost:8000/checkout.php,6,0,3
-1797870159904,69,Login,200,OK,Baca 1-4,text,true,,3757,506,4,7,http://localhost:8000/index.php,61,0,3
-1797870159904,61,Login-0,302,Found,Baca 1-4,text,true,,379,332,4,7,http://localhost:8000/login.php,61,0,3
-1797870159967,6,Login-1,200,OK,Baca 1-4,text,true,,3378,174,4,7,http://localhost:8000/index.php,6,0,3
-1797870160272,13,Cari Pesanan,200,OK,Baca 1-1,text,true,,15376,198,4,7,http://localhost:8000/pesanan.php?id_pelanggan=6322&p=1,11,0,2
-1797870160756,7,Buka Checkout,403,Forbidden,Tulis 2-1,text,false,,293,177,1,7,http://localhost:8000/checkout.php,6,0,2
-1797870161006,14,Cari Pesanan,200,OK,Baca 1-2,text,true,,5236,198,4,7,http://localhost:8000/pesanan.php?id_pelanggan=8568&p=1,12,0,2
-1797870161105,6,Buka Login,200,OK,Laporan 3-2,text,true,,1200,128,2,7,http://localhost:8000/login.php,5,0,2
-1797870161120,13,Cari Pesanan,200,OK,Baca 1-4,text,true,,5249,198,4,7,http://localhost:8000/pesanan.php?id_pelanggan=2724&p=1,10,0,2
-1797870161212,35,Cari Pesanan,200,OK,Baca 1-3,text,true,,5249,198,4,7,http://localhost:8000/pesanan.php?id_pelanggan=9329&p=1,32,0,4
-1797870161330,7,Laporan Omzet,200,OK,Laporan 3-1,text,true,,3544,176,2,7,http://localhost:8000/laporan.php,7,0,3
-1797870162167,13,Cari Pesanan,200,OK,Baca 1-4,text,true,,5249,198,5,8,http://localhost:8000/pesanan.php?id_pelanggan=9584&p=1,11,0,4
-1797870162797,14,Cari Pesanan,200,OK,Baca 1-1,text,true,,15375,197,5,8,http://localhost:8000/pesanan.php?id_pelanggan=181&p=1,11,0,3
-1797870163171,13,Cari Pesanan,200,OK,Baca 1-2,text,true,,5236,198,5,8,http://localhost:8000/pesanan.php?id_pelanggan=5322&p=1,10,0,2
-1797870163270,75,Login,200,OK,Laporan 3-2,text,true,,3757,506,2,8,http://localhost:8000/index.php,68,0,3
-1797870163270,68,Login-0,302,Found,Laporan 3-2,text,true,,379,332,2,8,http://localhost:8000/login.php,68,0,3
-1797870163339,6,Login-1,200,OK,Laporan 3-2,text,true,,3378,174,2,8,http://localhost:8000/index.php,5,0,1
-1797870163387,7,Checkout,403,Forbidden,Tulis 2-1,text,false,"Test failed: code expected to equal /
-
-****** received  : [[[403]]]
-
-****** comparison: [[[200]]]
-
-/",293,342,1,8,http://localhost:8000/checkout.php,6,0,3
-1797870163729,12,Cari Pesanan,200,OK,Baca 1-3,text,true,,5249,198,5,8,http://localhost:8000/pesanan.php?id_pelanggan=7732&p=1,9,0,2
-1797870163730,15,Buka Login,200,OK,Baca 1-5,text,true,,1200,128,5,8,http://localhost:8000/login.php,13,0,2
-1797870163746,8,Laporan Omzet,200,OK,Laporan 3-1,text,true,,3544,176,2,8,http://localhost:8000/laporan.php,8,0,2
-1797870164738,8,Buka Checkout,403,Forbidden,Tulis 2-1,text,false,,293,177,1,8,http://localhost:8000/checkout.php,6,0,3
-1797870164902,13,Cari Pesanan,200,OK,Baca 1-2,text,true,,5236,198,5,8,http://localhost:8000/pesanan.php?id_pelanggan=8772&p=1,10,0,3
-1797870164959,14,Cari Pesanan,200,OK,Baca 1-4,text,true,,5249,198,5,8,http://localhost:8000/pesanan.php?id_pelanggan=7212&p=1,11,0,2
-1797870165665,11,Cari Pesanan,200,OK,Baca 1-3,text,true,,5249,198,5,8,http://localhost:8000/pesanan.php?id_pelanggan=7750&p=1,9,0,3
-1797870165738,12,Cari Pesanan,200,OK,Baca 1-1,text,true,,15376,198,5,8,http://localhost:8000/pesanan.php?id_pelanggan=7188&p=1,10,0,3
-1797870165992,67,Login,200,OK,Baca 1-5,text,true,,3757,506,6,9,http://localhost:8000/index.php,61,0,4
-1797870165992,61,Login-0,302,Found,Baca 1-5,text,true,,379,332,6,9,http://localhost:8000/login.php,61,0,4
-1797870166054,5,Login-1,200,OK,Baca 1-5,text,true,,3378,174,6,9,http://localhost:8000/index.php,4,0,2
-1797870166338,8,Laporan Omzet,200,OK,Laporan 3-2,text,true,,3544,176,2,9,http://localhost:8000/laporan.php,6,0,2
-1797870166494,7,Laporan Omzet,200,OK,Laporan 3-1,text,true,,3544,176,2,9,http://localhost:8000/laporan.php,6,0,2
-1797870167477,13,Cari Pesanan,200,OK,Baca 1-4,text,true,,5249,198,6,9,http://localhost:8000/pesanan.php?id_pelanggan=3284&p=1,11,0,3
-1797870167596,14,Cari Pesanan,200,OK,Baca 1-2,text,true,,5236,198,6,9,http://localhost:8000/pesanan.php?id_pelanggan=6703&p=1,12,0,3
-1797870167628,6,Checkout,403,Forbidden,Tulis 2-1,text,false,"Test failed: code expected to equal /
-
-****** received  : [[[403]]]
-
-****** comparison: [[[200]]]
-
-/",293,343,1,9,http://localhost:8000/checkout.php,5,0,2
-1797870167739,8,Buka Login,200,OK,Baca 1-6,text,true,,1200,128,6,9,http://localhost:8000/login.php,7,0,2
-1797870167790,13,Cari Pesanan,200,OK,Baca 1-1,text,true,,15376,198,6,9,http://localhost:8000/pesanan.php?id_pelanggan=1657&p=1,10,0,4
-1797870168044,7,Laporan Omzet,200,OK,Laporan 3-1,text,true,,3544,176,2,9,http://localhost:8000/laporan.php,6,0,3
-1797870168598,11,Cari Pesanan,200,OK,Baca 1-3,text,true,,5249,198,6,9,http://localhost:8000/pesanan.php?id_pelanggan=3502&p=1,9,0,2
-1797870168767,11,Cari Pesanan,200,OK,Baca 1-5,text,true,,5249,198,6,9,http://localhost:8000/pesanan.php?id_pelanggan=8695&p=1,9,0,3
-1797870168851,7,Laporan Omzet,200,OK,Laporan 3-2,text,true,,3544,176,2,9,http://localhost:8000/laporan.php,6,0,3
-1797870169313,82,Login,200,OK,Baca 1-6,text,true,,3715,508,6,9,http://localhost:8000/index.php,76,0,2
-1797870169313,76,Login-0,302,Found,Baca 1-6,text,true,,379,334,6,9,http://localhost:8000/login.php,76,0,2
-1797870169390,5,Login-1,200,OK,Baca 1-6,text,true,,3336,174,6,9,http://localhost:8000/index.php,4,0,2
-1797870169494,12,Cari Pesanan,200,OK,Baca 1-2,text,true,,5235,197,6,9,http://localhost:8000/pesanan.php?id_pelanggan=408&p=1,9,0,2
-1797870169700,7,Buka Checkout,403,Forbidden,Tulis 2-1,text,false,,293,177,1,9,http://localhost:8000/checkout.php,6,0,2
-1797870169824,11,Cari Pesanan,200,OK,Baca 1-4,text,true,,5248,197,6,9,http://localhost:8000/pesanan.php?id_pelanggan=516&p=1,9,0,2
-1797870169899,22,Cari Pesanan,200,OK,Baca 1-1,text,true,,15375,197,6,9,http://localhost:8000/pesanan.php?id_pelanggan=417&p=1,20,0,2
-1797870169951,12,Cari Pesanan,200,OK,Baca 1-5,text,true,,5249,198,6,9,http://localhost:8000/pesanan.php?id_pelanggan=1047&p=1,9,0,2
-1797870171052,7,Laporan Omzet,200,OK,Laporan 3-1,text,true,,3544,176,2,10,http://localhost:8000/laporan.php,6,0,2
-1797870171078,27,Cari Pesanan,200,OK,Baca 1-1,text,true,,15376,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=5906&p=1,25,0,4
-1797870171117,11,Cari Pesanan,200,OK,Baca 1-3,text,true,,5249,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=5874&p=1,9,0,2
-1797870171225,11,Cari Pesanan,200,OK,Baca 1-4,text,true,,5249,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=4135&p=1,9,0,2
-1797870171400,6,Laporan Omzet,200,OK,Laporan 3-2,text,true,,3544,176,2,10,http://localhost:8000/laporan.php,6,0,2
-1797870171592,11,Cari Pesanan,200,OK,Baca 1-6,text,true,,15376,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=1753&p=1,8,0,2
-1797870171761,10,Checkout,403,Forbidden,Tulis 2-1,text,false,"Test failed: code expected to equal /
-
-****** received  : [[[403]]]
-
-****** comparison: [[[200]]]
-
-/",293,343,1,10,http://localhost:8000/checkout.php,9,0,4
-1797870171842,7,Buka Login,200,OK,Baca 1-7,text,true,,1200,128,7,10,http://localhost:8000/login.php,6,0,3
-1797870171930,11,Cari Pesanan,200,OK,Baca 1-2,text,true,,5236,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=2323&p=1,8,0,2
-1797870172610,13,Cari Pesanan,200,OK,Baca 1-1,text,true,,15376,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=6991&p=1,11,0,2
-1797870172712,7,Laporan Omzet,200,OK,Laporan 3-1,text,true,,3544,176,2,10,http://localhost:8000/laporan.php,6,0,3
-1797870172814,30,Cari Pesanan,200,OK,Baca 1-5,text,true,,5249,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=5190&p=1,28,0,2
-1797870173103,6,Laporan Omzet,200,OK,Laporan 3-2,text,true,,3544,176,2,10,http://localhost:8000/laporan.php,6,0,2
-1797870173184,12,Cari Pesanan,200,OK,Baca 1-3,text,true,,5249,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=7924&p=1,10,0,2
-1797870173774,14,Cari Pesanan,200,OK,Baca 1-2,text,true,,5236,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=9295&p=1,11,0,3
-1797870173976,7,Buka Checkout,403,Forbidden,Tulis 2-1,text,false,,293,177,1,10,http://localhost:8000/checkout.php,5,0,2
-1797870174158,12,Cari Pesanan,200,OK,Baca 1-4,text,true,,5249,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=8474&p=1,10,0,2
-1797870174213,71,Login,200,OK,Baca 1-7,text,true,,4953,502,7,10,http://localhost:8000/index.php,63,0,3
-1797870174213,63,Login-0,302,Found,Baca 1-7,text,true,,379,328,7,10,http://localhost:8000/login.php,63,0,3
-1797870174277,7,Login-1,200,OK,Baca 1-7,text,true,,4574,174,7,10,http://localhost:8000/index.php,5,0,3
-1797870174444,11,Cari Pesanan,200,OK,Baca 1-6,text,true,,15374,196,7,10,http://localhost:8000/pesanan.php?id_pelanggan=79&p=1,9,0,3
-1797870174762,16,Cari Pesanan,200,OK,Baca 1-5,text,true,,5249,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=1646&p=1,13,0,5
-1797870175167,6,Checkout,403,Forbidden,Tulis 2-1,text,false,"Test failed: code expected to equal /
-
-****** received  : [[[403]]]
-
-****** comparison: [[[200]]]
-
-/",293,343,1,10,http://localhost:8000/checkout.php,5,0,3
-1797870175445,6,Laporan Omzet,200,OK,Laporan 3-2,text,true,,3544,176,2,10,http://localhost:8000/laporan.php,5,0,2
-1797870175465,12,Cari Pesanan,200,OK,Baca 1-1,text,true,,15376,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=4104&p=1,10,0,4
-1797870175672,6,Laporan Omzet,200,OK,Laporan 3-1,text,true,,3544,176,2,10,http://localhost:8000/laporan.php,5,0,2
-1797870175693,12,Cari Pesanan,200,OK,Baca 1-3,text,true,,5249,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=1644&p=1,10,0,3
-1797870175766,12,Cari Pesanan,200,OK,Baca 1-4,text,true,,5249,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=7749&p=1,9,0,3
-1797870175905,13,Cari Pesanan,200,OK,Baca 1-6,text,true,,15376,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=9791&p=1,11,0,3
-1797870176459,12,Cari Pesanan,200,OK,Baca 1-2,text,true,,5236,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=4426&p=1,10,0,2
-1797870177177,11,Cari Pesanan,200,OK,Baca 1-3,text,true,,5249,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=1297&p=1,9,0,3
-1797870177282,11,Cari Pesanan,200,OK,Baca 1-7,text,true,,15450,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=6165&p=1,8,0,2
-1797870177503,13,Cari Pesanan,200,OK,Baca 1-5,text,true,,5249,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=2672&p=1,11,0,3
-1797870177604,7,Buka Checkout,403,Forbidden,Tulis 2-1,text,false,,293,177,1,10,http://localhost:8000/checkout.php,6,0,3
-1797870177837,6,Laporan Omzet,200,OK,Laporan 3-1,text,true,,3544,176,2,10,http://localhost:8000/laporan.php,5,0,2
-1797870178025,6,Laporan Omzet,200,OK,Laporan 3-2,text,true,,3544,176,2,10,http://localhost:8000/laporan.php,5,0,1
-1797870178275,12,Cari Pesanan,200,OK,Baca 1-4,text,true,,5249,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=3424&p=1,10,0,3
-1797870178323,13,Cari Pesanan,200,OK,Baca 1-2,text,true,,5235,197,7,10,http://localhost:8000/pesanan.php?id_pelanggan=760&p=1,10,0,3
-1797870178328,15,Cari Pesanan,200,OK,Baca 1-1,text,true,,15376,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=8516&p=1,13,0,2
-1797870178665,23,Cari Pesanan,200,OK,Baca 1-6,text,true,,15376,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=6402&p=1,21,0,3
-1797870178837,12,Cari Pesanan,200,OK,Baca 1-7,text,true,,15450,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=2859&p=1,10,0,2
-1797870179136,10,Cari Pesanan,200,OK,Baca 1-5,text,true,,5249,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=2988&p=1,7,0,2
-1797870179776,32,Cari Pesanan,200,OK,Baca 1-3,text,true,,5249,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=8293&p=1,30,0,3
-1797870179814,10,Cari Pesanan,200,OK,Baca 1-6,text,true,,15376,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=7794&p=1,8,0,2
-1797870179998,10,Cari Pesanan,200,OK,Baca 1-7,text,true,,15450,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=9347&p=1,8,0,2
-1797870180034,13,Cari Pesanan,200,OK,Baca 1-1,text,true,,15376,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=8705&p=1,10,0,3
-1797870180515,12,Cari Pesanan,200,OK,Baca 1-2,text,true,,5236,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=7693&p=1,9,0,2
-1797870180586,6,Checkout,403,Forbidden,Tulis 2-1,text,false,"Test failed: code expected to equal /
-
-****** received  : [[[403]]]
-
-****** comparison: [[[200]]]
-
-/",293,343,1,10,http://localhost:8000/checkout.php,6,0,3
-1797870180616,7,Laporan Omzet,200,OK,Laporan 3-1,text,true,,3544,176,2,10,http://localhost:8000/laporan.php,6,0,3
-1797870180654,7,Laporan Omzet,200,OK,Laporan 3-2,text,true,,3544,176,2,10,http://localhost:8000/laporan.php,6,0,3
-1797870180928,12,Cari Pesanan,200,OK,Baca 1-5,text,true,,5248,197,7,10,http://localhost:8000/pesanan.php?id_pelanggan=320&p=1,9,0,2
-1797870181059,34,Cari Pesanan,200,OK,Baca 1-4,text,true,,5249,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=6773&p=1,32,0,3
-1797870181932,12,Cari Pesanan,200,OK,Baca 1-3,text,true,,5249,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=5848&p=1,10,0,4
-1797870182040,11,Cari Pesanan,200,OK,Baca 1-6,text,true,,15376,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=1334&p=1,8,0,2
-1797870182151,7,Laporan Omzet,200,OK,Laporan 3-1,text,true,,3544,176,2,10,http://localhost:8000/laporan.php,6,0,2
-1797870182155,15,Cari Pesanan,200,OK,Baca 1-5,text,true,,5249,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=4292&p=1,12,0,3
-1797870182335,11,Cari Pesanan,200,OK,Baca 1-4,text,true,,5248,197,7,10,http://localhost:8000/pesanan.php?id_pelanggan=591&p=1,9,0,3
-1797870182558,14,Cari Pesanan,200,OK,Baca 1-1,text,true,,15375,197,7,10,http://localhost:8000/pesanan.php?id_pelanggan=248&p=1,12,0,3
-1797870182684,12,Cari Pesanan,200,OK,Baca 1-7,text,true,,15450,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=3656&p=1,9,0,3
-1797870182789,7,Buka Checkout,403,Forbidden,Tulis 2-1,text,false,,293,177,1,10,http://localhost:8000/checkout.php,6,0,3
-1797870182932,6,Laporan Omzet,200,OK,Laporan 3-2,text,true,,3544,176,2,10,http://localhost:8000/laporan.php,5,0,2
-1797870183461,34,Cari Pesanan,200,OK,Baca 1-5,text,true,,5249,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=9309&p=1,32,0,2
-1797870183492,12,Cari Pesanan,200,OK,Baca 1-2,text,true,,5236,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=2708&p=1,9,0,2
-1797870183625,26,Cari Pesanan,200,OK,Baca 1-6,text,true,,15376,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=6594&p=1,24,0,2
-1797870183841,7,Laporan Omzet,200,OK,Laporan 3-1,text,true,,3544,176,2,10,http://localhost:8000/laporan.php,6,0,1
-1797870183903,13,Cari Pesanan,200,OK,Baca 1-3,text,true,,5249,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=3521&p=1,10,0,3
-1797870184367,10,Cari Pesanan,200,OK,Baca 1-1,text,true,,15376,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=5052&p=1,8,0,2
-1797870184445,10,Cari Pesanan,200,OK,Baca 1-4,text,true,,5249,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=7271&p=1,7,0,2
-1797870184712,12,Cari Pesanan,200,OK,Baca 1-7,text,true,,15450,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=8384&p=1,9,0,2
-1797870184825,12,Cari Pesanan,200,OK,Baca 1-6,text,true,,15376,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=1339&p=1,10,0,2
-1797870184906,7,Checkout,403,Forbidden,Tulis 2-1,text,false,"Test failed: code expected to equal /
-
-****** received  : [[[403]]]
-
-****** comparison: [[[200]]]
-
-/",293,343,1,10,http://localhost:8000/checkout.php,6,0,3
-1797870184995,6,Laporan Omzet,200,OK,Laporan 3-2,text,true,,3544,176,2,10,http://localhost:8000/laporan.php,6,0,2
-1797870185606,12,Cari Pesanan,200,OK,Baca 1-3,text,true,,5249,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=5499&p=1,10,0,2
-1797870185697,29,Cari Pesanan,200,OK,Baca 1-2,text,true,,5236,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=2392&p=1,26,0,3
-1797870185806,13,Cari Pesanan,200,OK,Baca 1-7,text,true,,15450,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=1131&p=1,10,0,3
-1797870186121,31,Cari Pesanan,200,OK,Baca 1-5,text,true,,5249,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=1647&p=1,29,0,2
-1797870186201,6,Buka Checkout,403,Forbidden,Tulis 2-1,text,false,,293,177,1,10,http://localhost:8000/checkout.php,5,0,2
-1797870186231,11,Cari Pesanan,200,OK,Baca 1-4,text,true,,5249,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=9600&p=1,8,0,2
-1797870186447,6,Laporan Omzet,200,OK,Laporan 3-1,text,true,,3544,176,2,10,http://localhost:8000/laporan.php,6,0,2
-1797870187361,14,Cari Pesanan,200,OK,Baca 1-1,text,true,,15376,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=2192&p=1,12,0,2
-1797870187542,10,Cari Pesanan,200,OK,Baca 1-6,text,true,,15376,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=5119&p=1,8,0,2
-1797870187766,11,Checkout,403,Forbidden,Tulis 2-1,text,false,"Test failed: code expected to equal /
-
-****** received  : [[[403]]]
-
-****** comparison: [[[200]]]
-
-/",293,343,1,10,http://localhost:8000/checkout.php,10,0,5
-1797870187899,9,Laporan Omzet,200,OK,Laporan 3-2,text,true,,3544,176,2,10,http://localhost:8000/laporan.php,8,0,4
-1797870187960,12,Cari Pesanan,200,OK,Baca 1-7,text,true,,15450,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=9385&p=1,10,0,3
-1797870187991,13,Cari Pesanan,200,OK,Baca 1-5,text,true,,5249,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=3579&p=1,11,0,2
-1797870188355,14,Cari Pesanan,200,OK,Baca 1-2,text,true,,5235,197,7,10,http://localhost:8000/pesanan.php?id_pelanggan=156&p=1,10,0,3
-1797870188435,20,Cari Pesanan,200,OK,Baca 1-3,text,true,,5249,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=3791&p=1,18,0,2
-1797870188586,13,Cari Pesanan,200,OK,Baca 1-4,text,true,,5249,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=9952&p=1,11,0,4
-1797870188610,13,Cari Pesanan,200,OK,Baca 1-1,text,true,,15376,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=6143&p=1,10,0,3
-1797870188780,7,Laporan Omzet,200,OK,Laporan 3-1,text,true,,3544,176,2,10,http://localhost:8000/laporan.php,6,0,3
-1797870188975,6,Buka Checkout,403,Forbidden,Tulis 2-1,text,false,,293,177,1,10,http://localhost:8000/checkout.php,5,0,2
-1797870189399,7,Laporan Omzet,200,OK,Laporan 3-2,text,true,,3544,176,2,10,http://localhost:8000/laporan.php,6,0,2
-1797870189733,13,Cari Pesanan,200,OK,Baca 1-6,text,true,,15376,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=5041&p=1,10,0,3
-1797870189989,13,Cari Pesanan,200,OK,Baca 1-5,text,true,,5249,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=9870&p=1,9,0,3
-1797870190092,14,Cari Pesanan,200,OK,Baca 1-7,text,true,,15449,197,7,10,http://localhost:8000/pesanan.php?id_pelanggan=299&p=1,11,0,3
-1797870190500,7,Laporan Omzet,200,OK,Laporan 3-2,text,true,,3544,176,2,10,http://localhost:8000/laporan.php,6,0,2
-1797870190530,13,Cari Pesanan,200,OK,Baca 1-1,text,true,,15376,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=4139&p=1,10,0,3
-1797870190736,12,Cari Pesanan,200,OK,Baca 1-2,text,true,,5236,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=4919&p=1,9,0,2
-1797870190995,12,Cari Pesanan,200,OK,Baca 1-3,text,true,,5249,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=6930&p=1,10,0,3
-1797870191126,12,Cari Pesanan,200,OK,Baca 1-4,text,true,,5249,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=2730&p=1,9,0,3
-1797870191399,14,Cari Pesanan,200,OK,Baca 1-6,text,true,,15376,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=1930&p=1,10,0,3
-1797870191582,8,Laporan Omzet,200,OK,Laporan 3-2,text,true,,3544,176,2,10,http://localhost:8000/laporan.php,7,0,2
-1797870191587,8,Laporan Omzet,200,OK,Laporan 3-1,text,true,,3544,176,2,10,http://localhost:8000/laporan.php,7,0,3
-1797870191680,13,Cari Pesanan,200,OK,Baca 1-7,text,true,,15450,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=6466&p=1,10,0,3
-1797870191722,8,Checkout,403,Forbidden,Tulis 2-1,text,false,"Test failed: code expected to equal /
-
-****** received  : [[[403]]]
-
-****** comparison: [[[200]]]
-
-/",293,343,1,10,http://localhost:8000/checkout.php,7,0,4
-1797870192210,12,Cari Pesanan,200,OK,Baca 1-3,text,true,,5249,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=3108&p=1,9,0,3
-1797870192327,15,Cari Pesanan,200,OK,Baca 1-1,text,true,,15376,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=9949&p=1,12,0,4
-1797870192620,18,Cari Pesanan,200,OK,Baca 1-5,text,true,,5249,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=2374&p=1,13,0,3
-1797870192824,13,Cari Pesanan,200,OK,Baca 1-6,text,true,,15376,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=1977&p=1,10,0,3
-1797870192829,17,Cari Pesanan,200,OK,Baca 1-2,text,true,,5236,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=6527&p=1,15,0,2
-1797870193479,12,Cari Pesanan,200,OK,Baca 1-7,text,true,,15449,197,7,10,http://localhost:8000/pesanan.php?id_pelanggan=528&p=1,10,0,3
-1797870193547,13,Cari Pesanan,200,OK,Baca 1-4,text,true,,5249,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=1642&p=1,10,0,3
-1797870193984,7,Buka Checkout,403,Forbidden,Tulis 2-1,text,false,,293,177,1,10,http://localhost:8000/checkout.php,6,0,3
-1797870194161,9,Laporan Omzet,200,OK,Laporan 3-2,text,true,,3544,176,2,10,http://localhost:8000/laporan.php,8,0,4
-1797870194382,8,Laporan Omzet,200,OK,Laporan 3-1,text,true,,3544,176,2,10,http://localhost:8000/laporan.php,7,0,3
-1797870194581,10,Cari Pesanan,200,OK,Baca 1-7,text,true,,15450,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=9110&p=1,8,0,3
-1797870195056,12,Cari Pesanan,200,OK,Baca 1-1,text,true,,15376,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=7392&p=1,9,0,3
-1797870195153,13,Cari Pesanan,200,OK,Baca 1-3,text,true,,5249,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=8805&p=1,10,0,2
-1797870195358,13,Cari Pesanan,200,OK,Baca 1-2,text,true,,5235,197,7,10,http://localhost:8000/pesanan.php?id_pelanggan=285&p=1,10,0,2
-1797870195463,13,Cari Pesanan,200,OK,Baca 1-6,text,true,,15376,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=3614&p=1,10,0,2
-1797870195502,8,Checkout,403,Forbidden,Tulis 2-1,text,false,"Test failed: code expected to equal /
-
-****** received  : [[[403]]]
-
-****** comparison: [[[200]]]
-
-/",293,343,1,10,http://localhost:8000/checkout.php,7,0,3
-1797870195516,15,Cari Pesanan,200,OK,Baca 1-5,text,true,,5249,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=1191&p=1,12,0,4
-1797870195540,10,Laporan Omzet,200,OK,Laporan 3-1,text,true,,3544,176,2,10,http://localhost:8000/laporan.php,8,0,3
-1797870195954,14,Cari Pesanan,200,OK,Baca 1-4,text,true,,5249,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=4486&p=1,10,0,3
-1797870196129,9,Laporan Omzet,200,OK,Laporan 3-2,text,true,,3544,176,2,10,http://localhost:8000/laporan.php,7,0,3
-1797870196498,13,Cari Pesanan,200,OK,Baca 1-2,text,true,,5236,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=4051&p=1,10,0,2
-1797870196743,12,Cari Pesanan,200,OK,Baca 1-7,text,true,,15450,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=9311&p=1,9,0,3
-1797870196779,7,Buka Checkout,403,Forbidden,Tulis 2-1,text,false,,293,177,1,10,http://localhost:8000/checkout.php,6,0,2
-1797870196984,12,Cari Pesanan,200,OK,Baca 1-6,text,true,,15376,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=6838&p=1,10,0,3
-1797870197031,11,Cari Pesanan,200,OK,Baca 1-3,text,true,,5249,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=4102&p=1,9,0,3
-1797870197585,34,Cari Pesanan,200,OK,Baca 1-1,text,true,,15376,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=1071&p=1,31,0,2
-1797870197745,7,Laporan Omzet,200,OK,Laporan 3-1,text,true,,3544,176,2,10,http://localhost:8000/laporan.php,7,0,3
-1797870198017,8,Laporan Omzet,200,OK,Laporan 3-2,text,true,,3544,176,2,10,http://localhost:8000/laporan.php,7,0,3
-1797870198126,12,Cari Pesanan,200,OK,Baca 1-5,text,true,,5249,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=8531&p=1,9,0,2
-1797870198273,13,Cari Pesanan,200,OK,Baca 1-2,text,true,,5236,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=7791&p=1,10,0,3
-1797870198431,33,Cari Pesanan,200,OK,Baca 1-4,text,true,,5249,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=7437&p=1,30,0,3
-1797870198543,12,Cari Pesanan,200,OK,Baca 1-3,text,true,,5249,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=6965&p=1,9,0,2
-1797870198765,13,Cari Pesanan,200,OK,Baca 1-7,text,true,,15450,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=1358&p=1,11,0,4
-1797870198838,8,Laporan Omzet,200,OK,Laporan 3-1,text,true,,3544,176,2,10,http://localhost:8000/laporan.php,7,0,3
-1797870198886,13,Cari Pesanan,200,OK,Baca 1-6,text,true,,15376,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=9675&p=1,9,0,3
-1797870199531,7,Checkout,403,Forbidden,Tulis 2-1,text,false,"Test failed: code expected to equal /
-
-****** received  : [[[403]]]
-
-****** comparison: [[[200]]]
-
-/",293,343,1,10,http://localhost:8000/checkout.php,6,0,2
-1797870199545,13,Cari Pesanan,200,OK,Baca 1-4,text,true,,5249,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=8200&p=1,10,0,2
-1797870199549,19,Cari Pesanan,200,OK,Baca 1-5,text,true,,5249,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=2823&p=1,17,0,3
-1797870199859,13,Cari Pesanan,200,OK,Baca 1-1,text,true,,15376,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=4557&p=1,9,0,3
-1797870199967,8,Laporan Omzet,200,OK,Laporan 3-1,text,true,,3544,176,2,10,http://localhost:8000/laporan.php,7,0,3
-1797870200488,7,Laporan Omzet,200,OK,Laporan 3-2,text,true,,3544,176,2,10,http://localhost:8000/laporan.php,6,0,3
-1797870200721,12,Cari Pesanan,200,OK,Baca 1-4,text,true,,5248,197,7,10,http://localhost:8000/pesanan.php?id_pelanggan=672&p=1,9,0,2
-1797870200789,13,Cari Pesanan,200,OK,Baca 1-7,text,true,,15450,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=9294&p=1,10,0,3
-1797870201067,12,Cari Pesanan,200,OK,Baca 1-2,text,true,,5236,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=3376&p=1,10,0,3
-1797870201351,7,Buka Checkout,403,Forbidden,Tulis 2-1,text,false,,293,177,1,10,http://localhost:8000/checkout.php,6,0,3
-1797870201514,13,Cari Pesanan,200,OK,Baca 1-3,text,true,,5249,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=7078&p=1,10,0,4
-1797870201685,10,Cari Pesanan,200,OK,Baca 1-6,text,true,,15376,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=4111&p=1,8,0,2
-1797870201989,8,Laporan Omzet,200,OK,Laporan 3-1,text,true,,3544,176,2,10,http://localhost:8000/laporan.php,7,0,2
-1797870202316,13,Cari Pesanan,200,OK,Baca 1-7,text,true,,15450,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=9535&p=1,10,0,4
-1797870202415,11,Cari Pesanan,200,OK,Baca 1-1,text,true,,15376,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=6656&p=1,9,0,3
-1797870202479,12,Cari Pesanan,200,OK,Baca 1-5,text,true,,5249,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=9505&p=1,9,0,3
-1797870202491,8,Laporan Omzet,200,OK,Laporan 3-2,text,true,,3544,176,2,10,http://localhost:8000/laporan.php,7,0,3
-1797870203080,11,Cari Pesanan,200,OK,Baca 1-2,text,true,,5236,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=4273&p=1,8,0,2
-1797870203233,12,Cari Pesanan,200,OK,Baca 1-3,text,true,,5249,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=8529&p=1,10,0,2
-1797870203402,15,Cari Pesanan,200,OK,Baca 1-4,text,true,,5248,197,7,10,http://localhost:8000/pesanan.php?id_pelanggan=280&p=1,9,0,2
-1797870203421,8,Checkout,403,Forbidden,Tulis 2-1,text,false,"Test failed: code expected to equal /
-
-****** received  : [[[403]]]
-
-****** comparison: [[[200]]]
-
-/",293,343,1,10,http://localhost:8000/checkout.php,6,0,3
-1797870203594,26,Cari Pesanan,200,OK,Baca 1-5,text,true,,5249,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=3235&p=1,23,0,5
-1797870203662,11,Cari Pesanan,200,OK,Baca 1-1,text,true,,15376,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=6714&p=1,8,0,2
-1797870203840,12,Cari Pesanan,200,OK,Baca 1-7,text,true,,15450,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=9386&p=1,9,0,3
-1797870204179,12,Cari Pesanan,200,OK,Baca 1-6,text,true,,15376,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=6462&p=1,9,0,3
-1797870204263,12,Cari Pesanan,200,OK,Baca 1-2,text,true,,5236,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=4752&p=1,9,0,3
-1797870204432,7,Buka Checkout,403,Forbidden,Tulis 2-1,text,false,,293,177,1,10,http://localhost:8000/checkout.php,6,0,3
-1797870204602,7,Laporan Omzet,200,OK,Laporan 3-1,text,true,,3544,176,2,10,http://localhost:8000/laporan.php,6,0,2
-1797870204773,7,Laporan Omzet,200,OK,Laporan 3-2,text,true,,3544,176,2,10,http://localhost:8000/laporan.php,6,0,2
-1797870204973,11,Cari Pesanan,200,OK,Baca 1-1,text,true,,15376,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=2127&p=1,9,0,3
-1797870205605,12,Cari Pesanan,200,OK,Baca 1-4,text,true,,5249,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=1363&p=1,10,0,1
-1797870205639,12,Cari Pesanan,200,OK,Baca 1-5,text,true,,5249,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=1121&p=1,9,0,2
-1797870205685,12,Cari Pesanan,200,OK,Baca 1-2,text,true,,5236,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=7682&p=1,9,0,2
-1797870205742,11,Cari Pesanan,200,OK,Baca 1-3,text,true,,5249,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=2961&p=1,9,0,2
-1797870206027,7,Checkout,403,Forbidden,Tulis 2-1,text,false,"Test failed: code expected to equal /
-
-****** received  : [[[403]]]
-
-****** comparison: [[[200]]]
-
-/",293,343,1,10,http://localhost:8000/checkout.php,6,0,3
-1797870206113,7,Laporan Omzet,200,OK,Laporan 3-2,text,true,,3544,176,2,10,http://localhost:8000/laporan.php,6,0,2
-1797870206714,35,Cari Pesanan,200,OK,Baca 1-7,text,true,,15450,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=2946&p=1,32,0,2
-1797870206827,26,Cari Pesanan,200,OK,Baca 1-6,text,true,,15376,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=7499&p=1,25,0,2
-1797870207072,12,Cari Pesanan,200,OK,Baca 1-4,text,true,,5249,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=1040&p=1,9,0,2
-1797870207155,7,Laporan Omzet,200,OK,Laporan 3-1,text,true,,3544,176,2,10,http://localhost:8000/laporan.php,6,0,3
-1797870207462,14,Cari Pesanan,200,OK,Baca 1-1,text,true,,15376,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=1532&p=1,11,0,3
-1797870207486,13,Cari Pesanan,200,OK,Baca 1-3,text,true,,5249,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=8298&p=1,10,0,3
-1797870207860,13,Cari Pesanan,200,OK,Baca 1-2,text,true,,5235,197,7,10,http://localhost:8000/pesanan.php?id_pelanggan=670&p=1,10,0,3
-1797870207909,6,Buka Checkout,403,Forbidden,Tulis 2-1,text,false,,293,177,1,10,http://localhost:8000/checkout.php,6,0,3
-1797870208197,34,Cari Pesanan,200,OK,Baca 1-5,text,true,,5249,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=6759&p=1,32,0,2
-1797870208379,10,Cari Pesanan,200,OK,Baca 1-7,text,true,,15450,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=5733&p=1,8,0,2
-1797870208550,11,Cari Pesanan,200,OK,Baca 1-4,text,true,,5249,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=5093&p=1,8,0,2
-1797870208674,11,Cari Pesanan,200,OK,Baca 1-1,text,true,,15376,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=9694&p=1,9,0,3
-1797870208775,7,Laporan Omzet,200,OK,Laporan 3-2,text,true,,3544,176,2,10,http://localhost:8000/laporan.php,6,0,3
-1797870209434,21,Cari Pesanan,200,OK,Baca 1-6,text,true,,15376,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=8049&p=1,19,0,2
-1797870209591,7,Laporan Omzet,200,OK,Laporan 3-1,text,true,,3544,176,2,10,http://localhost:8000/laporan.php,6,0,2
-1797870209616,11,Cari Pesanan,200,OK,Baca 1-2,text,true,,5236,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=7026&p=1,9,0,3
-1797870209693,28,Cari Pesanan,200,OK,Baca 1-4,text,true,,5249,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=6366&p=1,25,0,3
-1797870209902,36,Cari Pesanan,200,OK,Baca 1-1,text,true,,15376,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=3488&p=1,33,0,2
-1797870210094,12,Cari Pesanan,200,OK,Baca 1-5,text,true,,5249,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=3711&p=1,10,0,2
-1797870210164,14,Cari Pesanan,200,OK,Baca 1-3,text,true,,5249,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=2468&p=1,11,0,4
-1797870210220,1757,Laporan Omzet,200,OK,Laporan 3-2,text,true,,3544,176,2,10,http://localhost:8000/laporan.php,1755,0,2
-1797870210479,1503,Checkout,403,Forbidden,Tulis 2-1,text,false,"Test failed: code expected to equal /
-
-****** received  : [[[403]]]
-
-****** comparison: [[[200]]]
-
-/",293,343,1,10,http://localhost:8000/checkout.php,1501,0,2
-1797870210702,1289,Cari Pesanan,200,OK,Baca 1-2,text,true,,5236,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=6011&p=1,1286,0,2
-1797870211234,765,Cari Pesanan,200,OK,Baca 1-7,text,true,,15450,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=5819&p=1,763,0,3
-1797870211375,629,Laporan Omzet,200,OK,Laporan 3-1,text,true,,3544,176,2,10,http://localhost:8000/laporan.php,628,0,3
-1797870211501,511,Cari Pesanan,200,OK,Baca 1-6,text,true,,15376,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=4813&p=1,508,0,3
-1797870212047,13,Cari Pesanan,200,OK,Baca 1-1,text,true,,15376,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=7333&p=1,9,0,2
-1797870212372,11,Cari Pesanan,200,OK,Baca 1-4,text,true,,5249,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=3029&p=1,9,0,3
-1797870212811,12,Cari Pesanan,200,OK,Baca 1-5,text,true,,5249,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=6588&p=1,10,0,3
-1797870213028,10,Cari Pesanan,200,OK,Baca 1-3,text,true,,5249,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=8586&p=1,8,0,2
-1797870213330,9,Laporan Omzet,200,OK,Laporan 3-1,text,true,,3544,176,2,10,http://localhost:8000/laporan.php,9,0,5
-1797870213806,12,Cari Pesanan,200,OK,Baca 1-1,text,true,,15376,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=8589&p=1,9,0,2
-1797870213867,11,Cari Pesanan,200,OK,Baca 1-6,text,true,,15376,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=1620&p=1,9,0,3
-1797870213887,6,Laporan Omzet,200,OK,Laporan 3-2,text,true,,3544,176,2,10,http://localhost:8000/laporan.php,5,0,2
-1797870214038,11,Cari Pesanan,200,OK,Baca 1-2,text,true,,5236,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=7869&p=1,9,0,2
-1797870214043,15,Cari Pesanan,200,OK,Baca 1-4,text,true,,5249,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=8448&p=1,12,0,2
-1797870214079,6,Buka Checkout,403,Forbidden,Tulis 2-1,text,false,,293,177,1,10,http://localhost:8000/checkout.php,5,0,3
-1797870214675,33,Cari Pesanan,200,OK,Baca 1-7,text,true,,15450,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=8498&p=1,30,0,3
-1797870214857,11,Cari Pesanan,200,OK,Baca 1-3,text,true,,5249,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=5073&p=1,9,0,2
-1797870215046,7,Laporan Omzet,200,OK,Laporan 3-1,text,true,,3544,176,2,10,http://localhost:8000/laporan.php,6,0,3
-1797870215071,7,Laporan Omzet,200,OK,Laporan 3-2,text,true,,3544,176,2,10,http://localhost:8000/laporan.php,6,0,2
-1797870215101,11,Cari Pesanan,200,OK,Baca 1-2,text,true,,5236,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=3860&p=1,9,0,2
-1797870215178,28,Cari Pesanan,200,OK,Baca 1-6,text,true,,15376,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=1573&p=1,25,0,2
-1797870215180,34,Cari Pesanan,200,OK,Baca 1-5,text,true,,5248,197,7,10,http://localhost:8000/pesanan.php?id_pelanggan=441&p=1,32,0,2
-1797870215595,11,Cari Pesanan,200,OK,Baca 1-4,text,true,,5249,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=6964&p=1,9,0,2
-1797870216165,12,Cari Pesanan,200,OK,Baca 1-2,text,true,,5236,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=8082&p=1,10,0,3
-1797870216289,12,Cari Pesanan,200,OK,Baca 1-1,text,true,,15376,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=8671&p=1,10,0,4
-1797870216334,5,Checkout,403,Forbidden,Tulis 2-1,text,false,"Test failed: code expected to equal /
-
-****** received  : [[[403]]]
-
-****** comparison: [[[200]]]
-
-/",293,343,1,10,http://localhost:8000/checkout.php,4,0,2
-1797870216372,10,Cari Pesanan,200,OK,Baca 1-3,text,true,,5249,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=8913&p=1,7,0,1
-1797870216528,31,Cari Pesanan,200,OK,Baca 1-7,text,true,,15450,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=6226&p=1,28,0,2
-1797870216704,11,Cari Pesanan,200,OK,Baca 1-5,text,true,,5249,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=8152&p=1,9,0,2
-1797870216811,11,Cari Pesanan,200,OK,Baca 1-6,text,true,,15376,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=1263&p=1,9,0,2
-1797870216988,7,Laporan Omzet,200,OK,Laporan 3-1,text,true,,3544,176,2,10,http://localhost:8000/laporan.php,6,0,2
-1797870217227,22,Cari Pesanan,200,OK,Baca 1-2,text,true,,5236,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=1189&p=1,19,0,3
-1797870217522,11,Cari Pesanan,200,OK,Baca 1-1,text,true,,15375,197,7,10,http://localhost:8000/pesanan.php?id_pelanggan=884&p=1,8,0,2
-1797870217651,25,Cari Pesanan,200,OK,Baca 1-4,text,true,,5249,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=3820&p=1,22,0,3
-1797870217882,7,Laporan Omzet,200,OK,Laporan 3-2,text,true,,3544,176,2,10,http://localhost:8000/laporan.php,6,0,3
-1797870218393,10,Cari Pesanan,200,OK,Baca 1-5,text,true,,5249,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=4421&p=1,8,0,2
-1797870218637,6,Buka Checkout,403,Forbidden,Tulis 2-1,text,false,,293,177,1,10,http://localhost:8000/checkout.php,5,0,2
-1797870218660,11,Cari Pesanan,200,OK,Baca 1-7,text,true,,15450,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=9595&p=1,9,0,3
-1797870219000,12,Cari Pesanan,200,OK,Baca 1-2,text,true,,5236,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=3932&p=1,9,0,2
-1797870219045,12,Cari Pesanan,200,OK,Baca 1-1,text,true,,15376,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=3005&p=1,9,0,2
-1797870219051,10,Laporan Omzet,200,OK,Laporan 3-2,text,true,,3544,176,2,10,http://localhost:8000/laporan.php,9,0,3
-1797870219248,12,Cari Pesanan,200,OK,Baca 1-3,text,true,,5249,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=3308&p=1,9,0,3
-1797870219256,12,Cari Pesanan,200,OK,Baca 1-6,text,true,,15376,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=6207&p=1,10,0,2
-1797870219468,6,Laporan Omzet,200,OK,Laporan 3-1,text,true,,3544,176,2,10,http://localhost:8000/laporan.php,5,0,2
-1797870219900,11,Cari Pesanan,200,OK,Baca 1-7,text,true,,15450,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=2995&p=1,8,0,3
-1797870220032,11,Cari Pesanan,200,OK,Baca 1-2,text,true,,5236,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=1928&p=1,9,0,3
-1797870220034,17,Cari Pesanan,200,OK,Baca 1-4,text,true,,5249,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=2271&p=1,15,0,2
-1797870220086,6,Checkout,403,Forbidden,Tulis 2-1,text,false,"Test failed: code expected to equal /
-
-****** received  : [[[403]]]
-
-****** comparison: [[[200]]]
-
-/",293,343,1,10,http://localhost:8000/checkout.php,5,0,2
-1797870220129,10,Cari Pesanan,200,OK,Baca 1-1,text,true,,15375,197,7,10,http://localhost:8000/pesanan.php?id_pelanggan=511&p=1,8,0,1
-1797870220825,7,Laporan Omzet,200,OK,Laporan 3-2,text,true,,3544,176,2,10,http://localhost:8000/laporan.php,6,0,2
-1797870220966,11,Cari Pesanan,200,OK,Baca 1-5,text,true,,5249,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=3394&p=1,8,0,2
-1797870221315,6,Laporan Omzet,200,OK,Laporan 3-1,text,true,,3544,176,2,10,http://localhost:8000/laporan.php,5,0,2
-1797870221413,12,Cari Pesanan,200,OK,Baca 1-1,text,true,,15376,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=7467&p=1,9,0,2
-1797870221870,11,Cari Pesanan,200,OK,Baca 1-6,text,true,,15376,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=2772&p=1,9,0,3
-1797870222101,9,Cari Pesanan,200,OK,Baca 1-3,text,true,,5249,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=6554&p=1,7,0,1
-1797870222239,7,Laporan Omzet,200,OK,Laporan 3-2,text,true,,3544,176,2,10,http://localhost:8000/laporan.php,6,0,2
-1797870222292,11,Cari Pesanan,200,OK,Baca 1-5,text,true,,5249,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=4537&p=1,8,0,3
-1797870222396,12,Cari Pesanan,200,OK,Baca 1-7,text,true,,15450,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=5766&p=1,10,0,3
-1797870222410,6,Buka Checkout,403,Forbidden,Tulis 2-1,text,false,,293,177,1,10,http://localhost:8000/checkout.php,6,0,3
-1797870222510,12,Cari Pesanan,200,OK,Baca 1-2,text,true,,5236,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=5000&p=1,9,0,2
-1797870222868,10,Cari Pesanan,200,OK,Baca 1-4,text,true,,5249,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=7380&p=1,8,0,3
-1797870223234,34,Cari Pesanan,200,OK,Baca 1-1,text,true,,15376,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=8519&p=1,31,0,1
-1797870223261,14,Cari Pesanan,200,OK,Baca 1-3,text,true,,5249,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=6732&p=1,11,0,3
-1797870223700,11,Cari Pesanan,200,OK,Baca 1-6,text,true,,15376,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=5773&p=1,8,0,2
-1797870224053,11,Cari Pesanan,200,OK,Baca 1-7,text,true,,15450,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=5181&p=1,8,0,2
-1797870224253,7,Laporan Omzet,200,OK,Laporan 3-1,text,true,,3544,176,2,10,http://localhost:8000/laporan.php,6,0,3
-1797870224269,7,Laporan Omzet,200,OK,Laporan 3-2,text,true,,3544,176,2,10,http://localhost:8000/laporan.php,6,0,2
-1797870224318,29,Cari Pesanan,200,OK,Baca 1-2,text,true,,5236,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=3184&p=1,27,0,3
-1797870224673,11,Cari Pesanan,200,OK,Baca 1-4,text,true,,5249,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=5237&p=1,8,0,2
-1797870224679,8,Checkout,403,Forbidden,Tulis 2-1,text,false,"Test failed: code expected to equal /
-
-****** received  : [[[403]]]
-
-****** comparison: [[[200]]]
-
-/",293,343,1,10,http://localhost:8000/checkout.php,7,0,3
-1797870224904,10,Cari Pesanan,200,OK,Baca 1-6,text,true,,15376,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=6946&p=1,8,0,2
-1797870225183,11,Cari Pesanan,200,OK,Baca 1-7,text,true,,15450,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=8753&p=1,9,0,3
-1797870225275,11,Cari Pesanan,200,OK,Baca 1-5,text,true,,5249,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=9362&p=1,8,0,2
-1797870225279,15,Cari Pesanan,200,OK,Baca 1-3,text,true,,5249,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=5751&p=1,13,0,2
-1797870225390,11,Cari Pesanan,200,OK,Baca 1-1,text,true,,15375,197,7,10,http://localhost:8000/pesanan.php?id_pelanggan=813&p=1,9,0,2
-1797870225750,6,Laporan Omzet,200,OK,Laporan 3-1,text,true,,3544,176,2,10,http://localhost:8000/laporan.php,6,0,3
-1797870225992,6,Buka Checkout,403,Forbidden,Tulis 2-1,text,false,,293,177,1,10,http://localhost:8000/checkout.php,5,0,2
-1797870226295,10,Cari Pesanan,200,OK,Baca 1-2,text,true,,5236,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=5164&p=1,8,0,2
-1797870226481,11,Cari Pesanan,200,OK,Baca 1-7,text,true,,15450,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=3158&p=1,9,0,3
-1797870226493,8,Laporan Omzet,200,OK,Laporan 3-2,text,true,,3544,176,2,10,http://localhost:8000/laporan.php,7,0,4
-1797870226998,12,Cari Pesanan,200,OK,Baca 1-4,text,true,,5249,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=3851&p=1,9,0,3
-1797870227187,7,Checkout,403,Forbidden,Tulis 2-1,text,false,"Test failed: code expected to equal /
-
-****** received  : [[[403]]]
-
-****** comparison: [[[200]]]
-
-/",293,343,1,10,http://localhost:8000/checkout.php,6,0,3
-1797870227486,10,Cari Pesanan,200,OK,Baca 1-6,text,true,,15376,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=4483&p=1,8,0,2
-1797870227511,34,Cari Pesanan,200,OK,Baca 1-3,text,true,,5249,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=5864&p=1,32,0,2
-1797870227556,21,Cari Pesanan,200,OK,Baca 1-5,text,true,,5249,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=5574&p=1,18,0,2
-1797870227701,7,Laporan Omzet,200,OK,Laporan 3-1,text,true,,3544,176,2,10,http://localhost:8000/laporan.php,6,0,3
-1797870228272,11,Cari Pesanan,200,OK,Baca 1-1,text,true,,15375,197,7,10,http://localhost:8000/pesanan.php?id_pelanggan=977&p=1,8,0,2
-1797870228579,7,Laporan Omzet,200,OK,Laporan 3-2,text,true,,3544,176,2,10,http://localhost:8000/laporan.php,6,0,2
-1797870228886,33,Cari Pesanan,200,OK,Baca 1-5,text,true,,5249,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=4131&p=1,31,0,3
-1797870229007,12,Cari Pesanan,200,OK,Baca 1-2,text,true,,5236,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=9348&p=1,9,0,2
-1797870229229,6,Laporan Omzet,200,OK,Laporan 3-1,text,true,,3544,176,2,10,http://localhost:8000/laporan.php,5,0,2
-1797870229260,11,Cari Pesanan,200,OK,Baca 1-7,text,true,,15450,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=4617&p=1,8,0,3
-1797870229325,10,Cari Pesanan,200,OK,Baca 1-6,text,true,,15376,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=9103&p=1,7,0,1
-1797870229477,10,Cari Pesanan,200,OK,Baca 1-4,text,true,,5249,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=5673&p=1,8,0,2
-1797870229925,8,Buka Checkout,403,Forbidden,Tulis 2-1,text,false,,293,177,1,10,http://localhost:8000/checkout.php,7,0,3
-1797870230105,11,Cari Pesanan,200,OK,Baca 1-2,text,true,,5236,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=1863&p=1,9,0,2
-1797870230356,8,Laporan Omzet,200,OK,Laporan 3-2,text,true,,3544,176,2,10,http://localhost:8000/laporan.php,6,0,2
-1797870230446,11,Cari Pesanan,200,OK,Baca 1-1,text,true,,15376,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=2677&p=1,9,0,2
-1797870230446,21,Cari Pesanan,200,OK,Baca 1-3,text,true,,5249,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=1155&p=1,19,0,3
-1797870230561,12,Cari Pesanan,200,OK,Baca 1-4,text,true,,5249,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=5610&p=1,10,0,3
-1797870231117,11,Cari Pesanan,200,OK,Baca 1-5,text,true,,5249,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=2044&p=1,9,0,3
-1797870231378,12,Cari Pesanan,200,OK,Baca 1-6,text,true,,15376,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=4162&p=1,9,0,2
-1797870232111,11,Cari Pesanan,200,OK,Baca 1-7,text,true,,15450,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=4520&p=1,9,0,3
-1797870232150,11,Cari Pesanan,200,OK,Baca 1-1,text,true,,15376,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=4230&p=1,7,0,2
-1797870232177,6,Laporan Omzet,200,OK,Laporan 3-1,text,true,,3544,176,2,10,http://localhost:8000/laporan.php,6,0,3
-1797870232549,10,Cari Pesanan,200,OK,Baca 1-6,text,true,,15376,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=6647&p=1,8,0,2
-1797870232638,7,Laporan Omzet,200,OK,Laporan 3-2,text,true,,3544,176,2,10,http://localhost:8000/laporan.php,6,0,2
-1797870232754,14,Cari Pesanan,200,OK,Baca 1-4,text,true,,5249,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=9722&p=1,9,0,2
-1797870232869,11,Cari Pesanan,200,OK,Baca 1-2,text,true,,5236,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=3168&p=1,10,0,2
-1797870232923,7,Checkout,403,Forbidden,Tulis 2-1,text,false,"Test failed: code expected to equal /
-
-****** received  : [[[403]]]
-
-****** comparison: [[[200]]]
-
-/",293,343,1,10,http://localhost:8000/checkout.php,6,0,2
-1797870233108,13,Cari Pesanan,200,OK,Baca 1-5,text,true,,5249,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=1712&p=1,10,0,4
-1797870233349,12,Cari Pesanan,200,OK,Baca 1-3,text,true,,5249,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=2889&p=1,10,0,3
-1797870234072,22,Cari Pesanan,200,OK,Baca 1-1,text,true,,15376,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=4223&p=1,19,0,3
-1797870234192,10,Cari Pesanan,200,OK,Baca 1-6,text,true,,15376,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=3255&p=1,8,0,2
-1797870234357,9,Buka Checkout,403,Forbidden,Tulis 2-1,text,false,,293,177,1,10,http://localhost:8000/checkout.php,7,0,3
-1797870234583,12,Cari Pesanan,200,OK,Baca 1-7,text,true,,15450,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=8662&p=1,8,0,2
-1797870234636,6,Laporan Omzet,200,OK,Laporan 3-1,text,true,,3544,176,2,10,http://localhost:8000/laporan.php,5,0,2
-1797870234712,9,Cari Pesanan,200,OK,Baca 1-3,text,true,,5249,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=9599&p=1,7,0,1
-1797870234965,7,Laporan Omzet,200,OK,Laporan 3-2,text,true,,3544,176,2,10,http://localhost:8000/laporan.php,6,0,3
-1797870235094,10,Cari Pesanan,200,OK,Baca 1-5,text,true,,5249,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=8942&p=1,8,0,2
-1797870235380,12,Cari Pesanan,200,OK,Baca 1-6,text,true,,15376,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=1739&p=1,9,0,2
-1797870235565,31,Cari Pesanan,200,OK,Baca 1-4,text,true,,5249,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=1683&p=1,29,0,3
-1797870235720,10,Cari Pesanan,200,OK,Baca 1-2,text,true,,5236,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=6749&p=1,8,0,2
-1797870235945,7,Checkout,403,Forbidden,Tulis 2-1,text,false,"Test failed: code expected to equal /
-
-****** received  : [[[403]]]
-
-****** comparison: [[[200]]]
-
-/",293,343,1,10,http://localhost:8000/checkout.php,6,0,2
-1797870236113,7,Laporan Omzet,200,OK,Laporan 3-2,text,true,,3544,176,2,10,http://localhost:8000/laporan.php,6,0,2
-1797870236189,7,Laporan Omzet,200,OK,Laporan 3-1,text,true,,3544,176,2,10,http://localhost:8000/laporan.php,6,0,2
-1797870236493,28,Cari Pesanan,200,OK,Baca 1-1,text,true,,15376,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=5258&p=1,26,0,2
-1797870236561,13,Cari Pesanan,200,OK,Baca 1-3,text,true,,5249,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=4006&p=1,10,0,5
-1797870236714,11,Cari Pesanan,200,OK,Baca 1-6,text,true,,15376,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=7593&p=1,8,0,2
-1797870236771,35,Cari Pesanan,200,OK,Baca 1-7,text,true,,15450,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=6675&p=1,32,0,2
-1797870236983,10,Cari Pesanan,200,OK,Baca 1-5,text,true,,5249,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=2562&p=1,7,0,2
-1797870237639,12,Cari Pesanan,200,OK,Baca 1-2,text,true,,5236,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=9880&p=1,9,0,3
-1797870237712,6,Laporan Omzet,200,OK,Laporan 3-1,text,true,,3544,176,2,10,http://localhost:8000/laporan.php,5,0,2
-1797870237723,6,Buka Checkout,403,Forbidden,Tulis 2-1,text,false,,293,177,1,10,http://localhost:8000/checkout.php,5,0,2
-1797870238303,7,Laporan Omzet,200,OK,Laporan 3-2,text,true,,3544,176,2,10,http://localhost:8000/laporan.php,6,0,2
-1797870238431,11,Cari Pesanan,200,OK,Baca 1-4,text,true,,5249,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=6458&p=1,9,0,2
-1797870238474,10,Cari Pesanan,200,OK,Baca 1-6,text,true,,15376,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=3777&p=1,8,0,2
-1797870238608,11,Cari Pesanan,200,OK,Baca 1-1,text,true,,15375,197,7,10,http://localhost:8000/pesanan.php?id_pelanggan=858&p=1,10,0,3
-1797870238960,10,Checkout,403,Forbidden,Tulis 2-1,text,false,"Test failed: code expected to equal /
-
-****** received  : [[[403]]]
-
-****** comparison: [[[200]]]
-
-/",293,343,1,10,http://localhost:8000/checkout.php,10,0,5
-1797870239099,12,Cari Pesanan,200,OK,Baca 1-2,text,true,,5236,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=2408&p=1,9,0,2
-1797870239294,35,Cari Pesanan,200,OK,Baca 1-7,text,true,,15450,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=5866&p=1,32,0,2
-1797870239406,7,Laporan Omzet,200,OK,Laporan 3-2,text,true,,3544,176,2,10,http://localhost:8000/laporan.php,6,0,2
-1797870239481,22,Cari Pesanan,200,OK,Baca 1-3,text,true,,5249,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=3774&p=1,19,0,3
-1797870239814,7,Laporan Omzet,200,OK,Laporan 3-1,text,true,,3544,176,2,10,http://localhost:8000/laporan.php,6,0,3
-1797870239868,12,Cari Pesanan,200,OK,Baca 1-5,text,true,,5247,196,7,10,http://localhost:8000/pesanan.php?id_pelanggan=67&p=1,10,0,3
-1797870240122,10,Cari Pesanan,200,OK,Baca 1-4,text,true,,5249,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=7164&p=1,8,0,2
-1797870240558,13,Cari Pesanan,200,OK,Baca 1-1,text,true,,15376,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=2227&p=1,11,0,2
-1797870240603,6,Buka Checkout,403,Forbidden,Tulis 2-1,text,false,,293,177,1,10,http://localhost:8000/checkout.php,5,0,2
-1797870240854,7,Laporan Omzet,200,OK,Laporan 3-2,text,true,,3544,176,2,10,http://localhost:8000/laporan.php,6,0,3
-1797870241056,27,Cari Pesanan,200,OK,Baca 1-2,text,true,,5236,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=7744&p=1,25,0,2
-1797870241231,11,Cari Pesanan,200,OK,Baca 1-6,text,true,,15376,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=7291&p=1,9,0,2
-1797870241458,11,Cari Pesanan,200,OK,Baca 1-5,text,true,,5248,197,7,10,http://localhost:8000/pesanan.php?id_pelanggan=526&p=1,8,0,1
-1797870241573,11,Cari Pesanan,200,OK,Baca 1-3,text,true,,5249,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=4868&p=1,9,0,2
-1797870241637,7,Checkout,403,Forbidden,Tulis 2-1,text,false,"Test failed: code expected to equal /
-
-****** received  : [[[403]]]
-
-****** comparison: [[[200]]]
-
-/",293,342,1,10,http://localhost:8000/checkout.php,5,0,3
-1797870241994,10,Cari Pesanan,200,OK,Baca 1-7,text,true,,15450,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=6761&p=1,8,0,3
-1797870242206,12,Cari Pesanan,200,OK,Baca 1-4,text,true,,5247,196,7,10,http://localhost:8000/pesanan.php?id_pelanggan=31&p=1,10,0,3
-1797870242345,7,Laporan Omzet,200,OK,Laporan 3-1,text,true,,3544,176,2,10,http://localhost:8000/laporan.php,6,0,2
-1797870243012,21,Cari Pesanan,200,OK,Baca 1-6,text,true,,15376,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=9768&p=1,18,0,2
-1797870243015,26,Cari Pesanan,200,OK,Baca 1-5,text,true,,5248,197,7,10,http://localhost:8000/pesanan.php?id_pelanggan=604&p=1,23,0,2
-1797870243136,11,Cari Pesanan,200,OK,Baca 1-3,text,true,,5249,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=7724&p=1,8,0,3
-1797870243171,34,Cari Pesanan,200,OK,Baca 1-7,text,true,,15450,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=7182&p=1,32,0,3
-1797870243236,6,Buka Checkout,403,Forbidden,Tulis 2-1,text,false,,293,177,1,10,http://localhost:8000/checkout.php,5,0,3
-1797870243241,10,Cari Pesanan,200,OK,Baca 1-1,text,true,,15376,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=9643&p=1,8,0,2
-1797870243377,12,Cari Pesanan,200,OK,Baca 1-2,text,true,,5236,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=2421&p=1,9,0,2
-1797870243701,6,Laporan Omzet,200,OK,Laporan 3-2,text,true,,3544,176,2,10,http://localhost:8000/laporan.php,6,0,3
-1797870243992,6,Laporan Omzet,200,OK,Laporan 3-1,text,true,,3544,176,2,10,http://localhost:8000/laporan.php,5,0,2
-1797870244166,11,Cari Pesanan,200,OK,Baca 1-3,text,true,,5249,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=5548&p=1,8,0,1
-1797870244348,12,Cari Pesanan,200,OK,Baca 1-7,text,true,,15450,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=3397&p=1,9,0,2
-1797870244546,25,Cari Pesanan,200,OK,Baca 1-6,text,true,,15376,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=9259&p=1,22,0,2
-1797870245204,15,Cari Pesanan,200,OK,Baca 1-4,text,true,,5249,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=7519&p=1,10,0,3
-1797870245226,11,Cari Pesanan,200,OK,Baca 1-5,text,true,,5249,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=1827&p=1,9,0,2
-1797870245306,7,Laporan Omzet,200,OK,Laporan 3-2,text,true,,3544,176,2,10,http://localhost:8000/laporan.php,6,0,2
-1797870245575,10,Cari Pesanan,200,OK,Baca 1-2,text,true,,5236,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=8940&p=1,9,0,3
-1797870245615,6,Checkout,403,Forbidden,Tulis 2-1,text,false,"Test failed: code expected to equal /
-
-****** received  : [[[403]]]
-
-****** comparison: [[[200]]]
-
-/",293,343,1,10,http://localhost:8000/checkout.php,5,0,2
-1797870245795,10,Cari Pesanan,200,OK,Baca 1-7,text,true,,15450,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=6260&p=1,8,0,2
-1797870245810,11,Cari Pesanan,200,OK,Baca 1-1,text,true,,15376,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=9063&p=1,8,0,2
-1797870246540,11,Cari Pesanan,200,OK,Baca 1-3,text,true,,5249,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=7173&p=1,9,0,2
-1797870246810,8,Buka Checkout,403,Forbidden,Tulis 2-1,text,false,,293,177,1,10,http://localhost:8000/checkout.php,7,0,3
-1797870246894,6,Laporan Omzet,200,OK,Laporan 3-1,text,true,,3544,176,2,10,http://localhost:8000/laporan.php,4,0,2
-1797870246968,10,Cari Pesanan,200,OK,Baca 1-1,text,true,,15376,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=9080&p=1,7,0,2
-1797870247003,12,Cari Pesanan,200,OK,Baca 1-4,text,true,,5249,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=5444&p=1,9,0,2
-1797870247111,10,Cari Pesanan,200,OK,Baca 1-5,text,true,,5249,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=8040&p=1,8,0,2
-1797870247387,12,Cari Pesanan,200,OK,Baca 1-2,text,true,,5236,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=3901&p=1,8,0,1
-1797870247396,11,Cari Pesanan,200,OK,Baca 1-6,text,true,,15376,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=8835&p=1,9,0,2
-1797870247582,30,Cari Pesanan,200,OK,Baca 1-7,text,true,,15450,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=5090&p=1,27,0,3
-1797870247652,7,Laporan Omzet,200,OK,Laporan 3-2,text,true,,3544,176,2,10,http://localhost:8000/laporan.php,6,0,3
-1797870248293,11,Cari Pesanan,200,OK,Baca 1-1,text,true,,15376,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=9840&p=1,9,0,3
-1797870248412,10,Cari Pesanan,200,OK,Baca 1-6,text,true,,15376,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=3904&p=1,7,0,2
-1797870248563,12,Cari Pesanan,200,OK,Baca 1-2,text,true,,5236,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=3258&p=1,10,0,4
-1797870248629,9,Cari Pesanan,200,OK,Baca 1-4,text,true,,5249,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=9425&p=1,7,0,1
-1797870248865,6,Laporan Omzet,200,OK,Laporan 3-1,text,true,,3544,176,2,10,http://localhost:8000/laporan.php,5,0,2
-1797870248921,10,Cari Pesanan,200,OK,Baca 1-3,text,true,,5249,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=9621&p=1,8,0,1
-1797870249190,6,Checkout,403,Forbidden,Tulis 2-1,text,false,"Test failed: code expected to equal /
-
-****** received  : [[[403]]]
-
-****** comparison: [[[200]]]
-
-/",293,343,1,10,http://localhost:8000/checkout.php,5,0,2
-1797870249742,13,Cari Pesanan,200,OK,Baca 1-2,text,true,,5236,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=9518&p=1,10,0,3
-1797870249800,11,Cari Pesanan,200,OK,Baca 1-4,text,true,,5249,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=2901&p=1,8,0,3
-1797870249943,7,Laporan Omzet,200,OK,Laporan 3-1,text,true,,3544,176,2,10,http://localhost:8000/laporan.php,6,0,3
-1797870250015,7,Laporan Omzet,200,OK,Laporan 3-2,text,true,,3544,176,2,10,http://localhost:8000/laporan.php,6,0,2
-1797870250075,12,Cari Pesanan,200,OK,Baca 1-5,text,true,,5249,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=3941&p=1,9,0,3
-1797870250086,10,Cari Pesanan,200,OK,Baca 1-7,text,true,,15450,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=8450&p=1,8,0,2
-1797870250458,6,Buka Checkout,403,Forbidden,Tulis 2-1,text,false,,293,177,1,10,http://localhost:8000/checkout.php,6,0,3
-1797870250560,13,Cari Pesanan,200,OK,Baca 1-6,text,true,,15376,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=3571&p=1,10,0,3
-1797870250579,28,Cari Pesanan,200,OK,Baca 1-1,text,true,,15376,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=5588&p=1,26,0,3
-1797870250968,32,Cari Pesanan,200,OK,Baca 1-4,text,true,,5249,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=6710&p=1,30,0,2
-1797870251154,13,Cari Pesanan,200,OK,Baca 1-3,text,true,,5249,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=5209&p=1,9,0,1
-1797870251184,35,Cari Pesanan,200,OK,Baca 1-5,text,true,,5249,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=1128&p=1,33,0,2
-1797870251882,7,Laporan Omzet,200,OK,Laporan 3-2,text,true,,3544,176,2,10,http://localhost:8000/laporan.php,6,0,2
-1797870252049,12,Cari Pesanan,200,OK,Baca 1-6,text,true,,15376,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=4807&p=1,9,0,2
-1797870252335,12,Cari Pesanan,200,OK,Baca 1-4,text,true,,5249,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=5321&p=1,9,0,3
-1797870252373,33,Cari Pesanan,200,OK,Baca 1-2,text,true,,5236,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=6646&p=1,31,0,2
-1797870252607,36,Cari Pesanan,200,OK,Baca 1-1,text,true,,15376,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=7192&p=1,33,0,3
-1797870252756,27,Cari Pesanan,200,OK,Baca 1-5,text,true,,5248,197,7,10,http://localhost:8000/pesanan.php?id_pelanggan=741&p=1,25,0,2
-1797870252770,17,Laporan Omzet,200,OK,Laporan 3-1,text,true,,3544,176,2,10,http://localhost:8000/laporan.php,16,0,2
-1797870252903,12,Cari Pesanan,200,OK,Baca 1-7,text,true,,15450,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=3445&p=1,9,0,2
-1797870252969,7,Checkout,403,Forbidden,Tulis 2-1,text,false,"Test failed: code expected to equal /
-
-****** received  : [[[403]]]
-
-****** comparison: [[[200]]]
-
-/",293,343,1,10,http://localhost:8000/checkout.php,6,0,3
-1797870253440,11,Cari Pesanan,200,OK,Baca 1-3,text,true,,5249,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=2041&p=1,9,0,3
-1797870253657,7,Laporan Omzet,200,OK,Laporan 3-2,text,true,,3544,176,2,10,http://localhost:8000/laporan.php,5,0,1
-1797870253734,10,Cari Pesanan,200,OK,Baca 1-4,text,true,,5249,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=1577&p=1,8,0,2
-1797870253860,11,Cari Pesanan,200,OK,Baca 1-6,text,true,,15376,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=7436&p=1,8,0,2
-1797870254052,11,Cari Pesanan,200,OK,Baca 1-1,text,true,,15376,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=7765&p=1,9,0,2
-1797870254088,7,Laporan Omzet,200,OK,Laporan 3-1,text,true,,3544,176,2,10,http://localhost:8000/laporan.php,5,0,2
-1797870254530,7,Buka Checkout,403,Forbidden,Tulis 2-1,text,false,,293,177,1,10,http://localhost:8000/checkout.php,5,0,2
-1797870255237,34,Cari Pesanan,200,OK,Baca 1-2,text,true,,5236,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=8348&p=1,31,0,2
-1797870255444,9,Cari Pesanan,200,OK,Baca 1-6,text,true,,15376,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=9674&p=1,8,0,2
-1797870255474,10,Cari Pesanan,200,OK,Baca 1-1,text,true,,15376,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=3073&p=1,8,0,2
-1797870255605,12,Cari Pesanan,200,OK,Baca 1-7,text,true,,15450,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=4746&p=1,9,0,2
-1797870255708,21,Cari Pesanan,200,OK,Baca 1-4,text,true,,5249,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=8243&p=1,19,0,2
-1797870255714,23,Cari Pesanan,200,OK,Baca 1-5,text,true,,5249,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=2766&p=1,21,0,1
-1797870255782,7,Laporan Omzet,200,OK,Laporan 3-2,text,true,,3544,176,2,10,http://localhost:8000/laporan.php,6,0,2
-1797870256284,23,Cari Pesanan,200,OK,Baca 1-3,text,true,,5249,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=7699&p=1,21,0,4
-1797870256499,6,Laporan Omzet,200,OK,Laporan 3-1,text,true,,3544,176,2,10,http://localhost:8000/laporan.php,5,0,2
-1797870256587,8,Checkout,403,Forbidden,Tulis 2-1,text,false,"Test failed: code expected to equal /
-
-****** received  : [[[403]]]
-
-****** comparison: [[[200]]]
-
-/",293,343,1,10,http://localhost:8000/checkout.php,7,0,3
-1797870256771,12,Cari Pesanan,200,OK,Baca 1-7,text,true,,15450,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=5724&p=1,9,0,2
-1797870257030,31,Cari Pesanan,200,OK,Baca 1-1,text,true,,15376,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=5134&p=1,29,0,2
-1797870257315,10,Cari Pesanan,200,OK,Baca 1-3,text,true,,5249,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=1848&p=1,8,0,2
-1797870257477,7,Laporan Omzet,200,OK,Laporan 3-2,text,true,,3544,176,2,10,http://localhost:8000/laporan.php,6,0,3
-1797870257622,34,Cari Pesanan,200,OK,Baca 1-5,text,true,,5249,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=4091&p=1,31,0,2
-1797870257895,6,Buka Checkout,403,Forbidden,Tulis 2-1,text,false,,293,177,1,10,http://localhost:8000/checkout.php,5,0,2
-1797870257941,11,Cari Pesanan,200,OK,Baca 1-2,text,true,,5235,197,7,10,http://localhost:8000/pesanan.php?id_pelanggan=423&p=1,9,0,2
-1797870258110,12,Cari Pesanan,200,OK,Baca 1-1,text,true,,15376,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=9968&p=1,10,0,4
-1797870258225,14,Cari Pesanan,200,OK,Baca 1-6,text,true,,15376,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=9955&p=1,11,0,4
-1797870258551,16,Cari Pesanan,200,OK,Baca 1-4,text,true,,5248,197,7,10,http://localhost:8000/pesanan.php?id_pelanggan=932&p=1,11,0,3
-1797870259072,11,Cari Pesanan,200,OK,Baca 1-2,text,true,,5236,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=9893&p=1,8,0,3
-1797870259171,7,Laporan Omzet,200,OK,Laporan 3-1,text,true,,3544,176,2,10,http://localhost:8000/laporan.php,6,0,2
-1797870259490,10,Cari Pesanan,200,OK,Baca 1-3,text,true,,5249,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=1995&p=1,8,0,2
-1797870259601,8,Laporan Omzet,200,OK,Laporan 3-2,text,true,,3544,176,2,10,http://localhost:8000/laporan.php,7,0,3
-1797870259626,12,Cari Pesanan,200,OK,Baca 1-7,text,true,,15450,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=4656&p=1,9,0,2
-1797870259935,11,Cari Pesanan,200,OK,Baca 1-5,text,true,,5249,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=3254&p=1,8,0,2
-1797870259984,31,Cari Pesanan,200,OK,Baca 1-1,text,true,,15376,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=7570&p=1,29,0,2
-1797870260146,11,Cari Pesanan,200,OK,Baca 1-6,text,true,,15376,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=5834&p=1,8,0,2
-1797870260208,11,Cari Pesanan,200,OK,Baca 1-2,text,true,,5235,197,7,10,http://localhost:8000/pesanan.php?id_pelanggan=927&p=1,8,0,2
-1797870260718,6,Checkout,403,Forbidden,Tulis 2-1,text,false,"Test failed: code expected to equal /
-
-****** received  : [[[403]]]
-
-****** comparison: [[[200]]]
-
-/",293,342,1,10,http://localhost:8000/checkout.php,5,0,2
-1797870260843,11,Cari Pesanan,200,OK,Baca 1-4,text,true,,5249,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=5478&p=1,9,0,3
-1797870260934,6,Laporan Omzet,200,OK,Laporan 3-1,text,true,,3544,176,2,10,http://localhost:8000/laporan.php,5,0,2
-1797870261239,11,Cari Pesanan,200,OK,Baca 1-1,text,true,,15376,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=2639&p=1,8,0,2
-1797870261536,11,Cari Pesanan,200,OK,Baca 1-7,text,true,,15450,198,7,10,http://localhost:8000/pesanan.php?id_pelanggan=4525&p=1,8,0,2
-1797870261751,22,Cari Pesanan,200,OK,Baca 1-5,text,true,,5248,197,7,10,http://localhost:8000/pesanan.php?id_pelanggan=137&p=1,20,0,2
-1797870261771,6,Buka Checkout,403,Forbidden,Tulis 2-1,text,false,,293,177,1,9,http://localhost:8000/checkout.php,5,0,2
-1797870261809,10,Cari Pesanan,200,OK,Baca 1-3,text,true,,5249,198,6,8,http://localhost:8000/pesanan.php?id_pelanggan=2232&p=1,8,0,2
-1797870262313,6,Laporan Omzet,200,OK,Laporan 3-1,text,true,,3544,176,2,8,http://localhost:8000/laporan.php,5,0,2
-1797870262384,10,Cari Pesanan,200,OK,Baca 1-6,text,true,,15376,198,6,7,http://localhost:8000/pesanan.php?id_pelanggan=5674&p=1,8,0,2
-1797870262452,7,Laporan Omzet,200,OK,Laporan 3-2,text,true,,3544,176,1,6,http://localhost:8000/laporan.php,6,0,3
-1797870262643,10,Cari Pesanan,200,OK,Baca 1-4,text,true,,5249,198,5,6,http://localhost:8000/pesanan.php?id_pelanggan=5157&p=1,8,0,2
-1797870262745,11,Cari Pesanan,200,OK,Baca 1-7,text,true,,15450,198,4,5,http://localhost:8000/pesanan.php?id_pelanggan=1308&p=1,9,0,1
-1797870262925,11,Cari Pesanan,200,OK,Baca 1-2,text,true,,5236,198,3,4,http://localhost:8000/pesanan.php?id_pelanggan=7284&p=1,9,0,2
-1797870262932,11,Cari Pesanan,200,OK,Baca 1-1,text,true,,15376,198,2,3,http://localhost:8000/pesanan.php?id_pelanggan=9709&p=1,9,0,2
-1797870263473,12,Cari Pesanan,200,OK,Baca 1-3,text,true,,5249,198,1,2,http://localhost:8000/pesanan.php?id_pelanggan=7157&p=1,9,0,2
-1797870263476,13,Laporan Omzet,200,OK,Laporan 3-2,text,true,,3544,176,1,1,http://localhost:8000/laporan.php,12,0,3
+1797878756073,65,Buka Login,200,OK,Baca 1-1,text,true,,1200,128,1,2,http://localhost:8000/login.php,63,0,46
+1797878756072,65,Buka Login,200,OK,Tulis 2-1,text,true,,1200,128,1,2,http://localhost:8000/login.php,63,0,46
+1797878756072,65,Buka Login,200,OK,Tulis 2-1,text,true,,1200,128,1,2,http://localhost:8000/login.php,63,0,46
+1797878757412,86,Login,200,OK,Tulis 2-1,text,true,,4953,502,1,2,http://localhost:8000/index.php,78,0,8
+1797878757412,78,Login-0,302,Found,Tulis 2-1,text,true,,379,328,1,2,http://localhost:8000/login.php,78,0,8
+1797878757491,7,Login-1,200,OK,Tulis 2-1,text,true,,4574,174,1,2,http://localhost:8000/index.php,5,0,2
+1797878757412,86,Login,200,OK,Tulis 2-1,text,true,,4953,502,1,2,http://localhost:8000/index.php,78,0,8
+1797878757412,78,Login-0,302,Found,Tulis 2-1,text,true,,379,328,1,2,http://localhost:8000/login.php,78,0,8
+1797878757491,7,Login-1,200,OK,Tulis 2-1,text,true,,4574,174,1,2,http://localhost:8000/index.php,5,0,2
+1797878758174,86,Login,200,OK,Baca 1-1,text,true,,4953,502,2,3,http://localhost:8000/index.php,80,0,2
+1797878758174,80,Login-0,302,Found,Baca 1-1,text,true,,379,328,2,3,http://localhost:8000/login.php,80,0,2
+1797878758254,6,Login-1,200,OK,Baca 1-1,text,true,,4574,174,2,3,http://localhost:8000/index.php,4,0,2
+1797878758533,7,Buka Checkout,200,OK,Tulis 2-1,text,true,,1920,177,1,3,http://localhost:8000/checkout.php,6,0,2
+1797878758533,7,Buka Checkout,200,OK,Tulis 2-1,text,true,,1920,177,1,3,http://localhost:8000/checkout.php,6,0,2
+1797878758979,7,Buka Login,200,OK,Baca 1-2,text,true,,1200,128,2,3,http://localhost:8000/login.php,7,0,4
+1797878760173,59,Checkout,200,OK,Tulis 2-1,text,true,,1983,356,1,3,http://localhost:8000/checkout.php,58,0,2
+1797878760173,59,Checkout,200,OK,Tulis 2-1,text,true,,1983,356,1,3,http://localhost:8000/checkout.php,58,0,2
+1797878760403,88,Login,200,OK,Baca 1-2,text,true,,3715,508,2,3,http://localhost:8000/index.php,82,0,2
+1797878760403,82,Login-0,302,Found,Baca 1-2,text,true,,379,334,2,3,http://localhost:8000/login.php,82,0,2
+1797878760485,6,Login-1,200,OK,Baca 1-2,text,true,,3336,174,2,3,http://localhost:8000/index.php,5,0,2
+1797878760916,12,Cari Pesanan,200,OK,Baca 1-1,text,true,,15449,198,2,3,http://localhost:8000/pesanan.php?id_pelanggan=8296&p=1,10,0,2
+1797878761662,7,Buka Checkout,200,OK,Tulis 2-1,text,true,,1920,177,1,3,http://localhost:8000/checkout.php,6,0,3
+1797878761662,7,Buka Checkout,200,OK,Tulis 2-1,text,true,,1920,177,1,3,http://localhost:8000/checkout.php,6,0,3
+1797878762801,25,Checkout,200,OK,Tulis 2-1,text,true,,1983,356,1,4,http://localhost:8000/checkout.php,25,0,3
+1797878762801,25,Checkout,200,OK,Tulis 2-1,text,true,,1983,356,1,4,http://localhost:8000/checkout.php,25,0,3
+1797878763006,11,Cari Pesanan,200,OK,Baca 1-2,text,true,,15371,197,3,4,http://localhost:8000/pesanan.php?id_pelanggan=974&p=1,8,0,2
+1797878763792,10,Cari Pesanan,200,OK,Baca 1-1,text,true,,15446,198,3,4,http://localhost:8000/pesanan.php?id_pelanggan=9329&p=1,8,0,2
+1797878764133,6,Buka Checkout,200,OK,Tulis 2-1,text,true,,1920,177,1,4,http://localhost:8000/checkout.php,5,0,2
+1797878764133,6,Buka Checkout,200,OK,Tulis 2-1,text,true,,1920,177,1,4,http://localhost:8000/checkout.php,5,0,2
+1797878765158,15,Cari Pesanan,200,OK,Baca 1-2,text,true,,15372,198,3,4,http://localhost:8000/pesanan.php?id_pelanggan=6168&p=1,11,0,3
+1797878765174,8,Buka Login,200,OK,Baca 1-3,text,true,,1200,128,3,4,http://localhost:8000/login.php,8,0,2
+1797878765646,12,Cari Pesanan,200,OK,Baca 1-1,text,true,,15446,198,3,4,http://localhost:8000/pesanan.php?id_pelanggan=9990&p=1,9,0,3
+1797878767106,22,Checkout,200,OK,Tulis 2-1,text,true,,1983,356,1,5,http://localhost:8000/checkout.php,20,0,2
+1797878767106,22,Checkout,200,OK,Tulis 2-1,text,true,,1983,356,1,5,http://localhost:8000/checkout.php,20,0,2
+1797878767309,10,Cari Pesanan,200,OK,Baca 1-2,text,true,,15371,198,4,5,http://localhost:8000/pesanan.php?id_pelanggan=2724&p=1,8,0,2
+1797878767953,67,Login,200,OK,Baca 1-3,text,true,,4200,511,4,5,http://localhost:8000/index.php,60,0,2
+1797878767953,60,Login-0,302,Found,Baca 1-3,text,true,,379,337,4,5,http://localhost:8000/login.php,60,0,2
+1797878768013,7,Login-1,200,OK,Baca 1-3,text,true,,3821,174,4,5,http://localhost:8000/index.php,6,0,3
+1797878768237,11,Cari Pesanan,200,OK,Baca 1-1,text,true,,15445,198,4,5,http://localhost:8000/pesanan.php?id_pelanggan=6322&p=1,8,0,2
+1797878768530,8,Buka Login,200,OK,Baca 1-4,text,true,,1200,128,4,5,http://localhost:8000/login.php,7,0,3
+1797878769569,7,Buka Checkout,200,OK,Tulis 2-1,text,true,,1920,177,1,5,http://localhost:8000/checkout.php,6,0,3
+1797878769569,7,Buka Checkout,200,OK,Tulis 2-1,text,true,,1920,177,1,5,http://localhost:8000/checkout.php,6,0,3
+1797878770116,11,Cari Pesanan,200,OK,Baca 1-3,text,true,,5236,198,4,5,http://localhost:8000/pesanan.php?id_pelanggan=9072&p=1,9,0,2
+1797878770248,27,Cari Pesanan,200,OK,Baca 1-2,text,true,,15370,197,4,5,http://localhost:8000/pesanan.php?id_pelanggan=955&p=1,25,0,2
+1797878770559,14,Cari Pesanan,200,OK,Baca 1-1,text,true,,15444,197,4,5,http://localhost:8000/pesanan.php?id_pelanggan=181&p=1,12,0,2
+1797878770920,34,Checkout,200,OK,Tulis 2-1,text,true,,1983,356,1,6,http://localhost:8000/checkout.php,33,0,2
+1797878770920,34,Checkout,200,OK,Tulis 2-1,text,true,,1983,356,1,6,http://localhost:8000/checkout.php,33,0,2
+1797878771378,38,Cari Pesanan,200,OK,Baca 1-2,text,true,,15368,198,5,6,http://localhost:8000/pesanan.php?id_pelanggan=9584&p=1,36,0,3
+1797878771511,69,Login,200,OK,Baca 1-4,text,true,,4953,502,5,6,http://localhost:8000/index.php,62,0,2
+1797878771511,62,Login-0,302,Found,Baca 1-4,text,true,,379,328,5,6,http://localhost:8000/login.php,62,0,2
+1797878771574,6,Login-1,200,OK,Baca 1-4,text,true,,4574,174,5,6,http://localhost:8000/index.php,4,0,2
+1797878771756,14,Cari Pesanan,200,OK,Baca 1-3,text,true,,5236,198,5,6,http://localhost:8000/pesanan.php?id_pelanggan=5322&p=1,11,0,3
+1797878772803,22,Cari Pesanan,200,OK,Baca 1-1,text,true,,15442,198,5,6,http://localhost:8000/pesanan.php?id_pelanggan=7732&p=1,20,0,2
+1797878772893,7,Buka Checkout,200,OK,Tulis 2-1,text,true,,1920,177,1,6,http://localhost:8000/checkout.php,7,0,3
+1797878772893,7,Buka Checkout,200,OK,Tulis 2-1,text,true,,1920,177,1,6,http://localhost:8000/checkout.php,7,0,3
+1797878773458,7,Buka Login,200,OK,Baca 1-5,text,true,,1200,128,5,6,http://localhost:8000/login.php,6,0,2
+1797878773999,10,Cari Pesanan,200,OK,Baca 1-3,text,true,,5236,198,5,6,http://localhost:8000/pesanan.php?id_pelanggan=8772&p=1,8,0,2
+1797878774040,23,Cari Pesanan,200,OK,Baca 1-4,text,true,,15440,196,5,6,http://localhost:8000/pesanan.php?id_pelanggan=73&p=1,20,0,2
+1797878774181,25,Cari Pesanan,200,OK,Baca 1-2,text,true,,15368,198,5,6,http://localhost:8000/pesanan.php?id_pelanggan=7188&p=1,22,0,2
+1797878774841,18,Checkout,200,OK,Tulis 2-1,text,true,,1983,356,1,6,http://localhost:8000/checkout.php,18,0,3
+1797878774841,18,Checkout,200,OK,Tulis 2-1,text,true,,1983,356,1,6,http://localhost:8000/checkout.php,18,0,3
+1797878774844,24,Cari Pesanan,200,OK,Baca 1-1,text,true,,15441,198,5,6,http://localhost:8000/pesanan.php?id_pelanggan=7513&p=1,22,0,2
+1797878775259,12,Cari Pesanan,200,OK,Baca 1-3,text,true,,5236,198,6,7,http://localhost:8000/pesanan.php?id_pelanggan=7750&p=1,10,0,2
+1797878775330,12,Cari Pesanan,200,OK,Baca 1-2,text,true,,15367,198,6,7,http://localhost:8000/pesanan.php?id_pelanggan=3284&p=1,10,0,3
+1797878775514,10,Cari Pesanan,200,OK,Baca 1-4,text,true,,15441,198,6,7,http://localhost:8000/pesanan.php?id_pelanggan=6703&p=1,8,0,2
+1797878776050,84,Login,200,OK,Baca 1-5,text,true,,3757,506,6,7,http://localhost:8000/index.php,77,0,2
+1797878776050,77,Login-0,302,Found,Baca 1-5,text,true,,379,332,6,7,http://localhost:8000/login.php,77,0,2
+1797878776127,7,Login-1,200,OK,Baca 1-5,text,true,,3378,174,6,7,http://localhost:8000/index.php,6,0,2
+1797878776242,7,Buka Login,200,OK,Baca 1-6,text,true,,1200,128,6,7,http://localhost:8000/login.php,6,0,2
+1797878776578,10,Cari Pesanan,200,OK,Baca 1-4,text,true,,15441,198,6,7,http://localhost:8000/pesanan.php?id_pelanggan=6418&p=1,8,0,2
+1797878776773,30,Cari Pesanan,200,OK,Baca 1-1,text,true,,15441,198,6,7,http://localhost:8000/pesanan.php?id_pelanggan=1657&p=1,28,0,3
+1797878777015,21,Cari Pesanan,200,OK,Baca 1-2,text,true,,15366,197,6,7,http://localhost:8000/pesanan.php?id_pelanggan=408&p=1,18,0,2
+1797878777291,11,Cari Pesanan,200,OK,Baca 1-5,text,true,,5237,198,6,7,http://localhost:8000/pesanan.php?id_pelanggan=8695&p=1,9,0,2
+1797878777374,11,Cari Pesanan,200,OK,Baca 1-3,text,true,,5235,197,6,7,http://localhost:8000/pesanan.php?id_pelanggan=516&p=1,9,0,2
+1797878777484,6,Buka Checkout,200,OK,Tulis 2-1,text,true,,1920,177,1,7,http://localhost:8000/checkout.php,5,0,2
+1797878777484,6,Buka Checkout,200,OK,Tulis 2-1,text,true,,1920,177,1,7,http://localhost:8000/checkout.php,5,0,2
+1797878777718,34,Cari Pesanan,200,OK,Baca 1-4,text,true,,15440,197,6,7,http://localhost:8000/pesanan.php?id_pelanggan=417&p=1,32,0,2
+1797878778390,27,Cari Pesanan,200,OK,Baca 1-2,text,true,,15367,198,6,7,http://localhost:8000/pesanan.php?id_pelanggan=1047&p=1,24,0,2
+1797878778914,18,Checkout,200,OK,Tulis 2-1,text,true,,1983,356,1,7,http://localhost:8000/checkout.php,16,0,3
+1797878778914,18,Checkout,200,OK,Tulis 2-1,text,true,,1983,356,1,7,http://localhost:8000/checkout.php,16,0,3
+1797878778930,10,Cari Pesanan,200,OK,Baca 1-5,text,true,,5234,198,6,7,http://localhost:8000/pesanan.php?id_pelanggan=2323&p=1,8,0,3
+1797878778974,32,Cari Pesanan,200,OK,Baca 1-3,text,true,,5236,198,6,7,http://localhost:8000/pesanan.php?id_pelanggan=4135&p=1,30,0,2
+1797878779114,29,Cari Pesanan,200,OK,Baca 1-4,text,true,,15438,198,6,7,http://localhost:8000/pesanan.php?id_pelanggan=5906&p=1,27,0,2
+1797878779054,92,Login,200,OK,Baca 1-6,text,true,,3757,506,6,7,http://localhost:8000/index.php,81,0,2
+1797878779054,81,Login-0,302,Found,Baca 1-6,text,true,,379,332,6,7,http://localhost:8000/login.php,81,0,2
+1797878779135,11,Login-1,200,OK,Baca 1-6,text,true,,3378,174,6,7,http://localhost:8000/index.php,10,0,2
+1797878779729,29,Cari Pesanan,200,OK,Baca 1-1,text,true,,15438,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=5874&p=1,27,0,3
+1797878779961,14,Cari Pesanan,200,OK,Baca 1-2,text,true,,15364,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=5190&p=1,12,0,2
+1797878780058,7,Buka Checkout,200,OK,Tulis 2-1,text,true,,1920,177,1,8,http://localhost:8000/checkout.php,6,0,3
+1797878780058,7,Buka Checkout,200,OK,Tulis 2-1,text,true,,1920,177,1,8,http://localhost:8000/checkout.php,6,0,3
+1797878780236,10,Cari Pesanan,200,OK,Baca 1-5,text,true,,5234,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=6991&p=1,8,0,2
+1797878780575,11,Cari Pesanan,200,OK,Baca 1-3,text,true,,5236,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=7924&p=1,9,0,1
+1797878781290,7,Buka Login,200,OK,Baca 1-7,text,true,,1200,128,7,8,http://localhost:8000/login.php,6,0,2
+1797878781311,11,Cari Pesanan,200,OK,Baca 1-6,text,true,,5234,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=1753&p=1,8,0,2
+1797878782036,10,Cari Pesanan,200,OK,Baca 1-4,text,true,,15438,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=8474&p=1,8,0,2
+1797878782081,10,Cari Pesanan,200,OK,Baca 1-1,text,true,,15438,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=5101&p=1,8,0,2
+1797878782345,13,Cari Pesanan,200,OK,Baca 1-3,text,true,,5236,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=1646&p=1,11,0,4
+1797878782392,65,Login,200,OK,Baca 1-7,text,true,,4953,502,7,8,http://localhost:8000/index.php,59,0,2
+1797878782392,59,Login-0,302,Found,Baca 1-7,text,true,,379,328,7,8,http://localhost:8000/login.php,59,0,2
+1797878782452,5,Login-1,200,OK,Baca 1-7,text,true,,4574,174,7,8,http://localhost:8000/index.php,3,0,2
+1797878782574,32,Cari Pesanan,200,OK,Baca 1-2,text,true,,15364,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=9295&p=1,30,0,2
+1797878782829,16,Checkout,200,OK,Tulis 2-1,text,true,,1983,356,1,8,http://localhost:8000/checkout.php,15,0,3
+1797878782829,16,Checkout,200,OK,Tulis 2-1,text,true,,1983,356,1,8,http://localhost:8000/checkout.php,15,0,3
+1797878783223,22,Cari Pesanan,200,OK,Baca 1-5,text,true,,5232,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=4104&p=1,20,0,3
+1797878783230,24,Cari Pesanan,200,OK,Baca 1-4,text,true,,15436,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=4426&p=1,21,0,3
+1797878783379,10,Cari Pesanan,200,OK,Baca 1-6,text,true,,5232,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=1644&p=1,8,0,3
+1797878783542,11,Cari Pesanan,200,OK,Baca 1-7,text,true,,15434,196,7,8,http://localhost:8000/pesanan.php?id_pelanggan=79&p=1,9,0,2
+1797878783842,12,Cari Pesanan,200,OK,Baca 1-3,text,true,,5236,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=9791&p=1,9,0,2
+1797878783903,32,Cari Pesanan,200,OK,Baca 1-1,text,true,,15436,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=7749&p=1,30,0,2
+1797878784597,11,Cari Pesanan,200,OK,Baca 1-6,text,true,,5232,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=3424&p=1,9,0,3
+1797878784906,29,Cari Pesanan,200,OK,Baca 1-4,text,true,,15436,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=1297&p=1,27,0,2
+1797878784906,33,Buka Checkout,200,OK,Tulis 2-1,text,true,,1920,177,1,8,http://localhost:8000/checkout.php,33,0,2
+1797878784906,33,Buka Checkout,200,OK,Tulis 2-1,text,true,,1920,177,1,8,http://localhost:8000/checkout.php,33,0,2
+1797878784918,52,Cari Pesanan,200,OK,Baca 1-2,text,true,,15362,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=2672&p=1,47,0,2
+1797878785057,33,Cari Pesanan,200,OK,Baca 1-1,text,true,,15436,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=8293&p=1,31,0,2
+1797878785126,12,Cari Pesanan,200,OK,Baca 1-5,text,true,,5232,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=8516&p=1,10,0,3
+1797878785651,11,Cari Pesanan,200,OK,Baca 1-6,text,true,,5232,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=2859&p=1,8,0,2
+1797878786069,25,Cari Pesanan,200,OK,Baca 1-3,text,true,,5235,197,7,8,http://localhost:8000/pesanan.php?id_pelanggan=760&p=1,22,0,2
+1797878786154,38,Checkout,200,OK,Tulis 2-1,text,true,,1983,356,1,8,http://localhost:8000/checkout.php,37,0,3
+1797878786154,38,Checkout,200,OK,Tulis 2-1,text,true,,1983,356,1,8,http://localhost:8000/checkout.php,37,0,3
+1797878786218,11,Cari Pesanan,200,OK,Baca 1-7,text,true,,15433,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=6402&p=1,8,0,2
+1797878786816,21,Cari Pesanan,200,OK,Baca 1-2,text,true,,15359,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=6773&p=1,18,0,2
+1797878787383,5,Buka Checkout,200,OK,Tulis 2-1,text,true,,1920,177,1,8,http://localhost:8000/checkout.php,4,0,2
+1797878787383,5,Buka Checkout,200,OK,Tulis 2-1,text,true,,1920,177,1,8,http://localhost:8000/checkout.php,4,0,2
+1797878787572,12,Cari Pesanan,200,OK,Baca 1-1,text,true,,15433,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=7693&p=1,8,0,2
+1797878787675,20,Cari Pesanan,200,OK,Baca 1-5,text,true,,5229,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=8705&p=1,18,0,2
+1797878787703,13,Cari Pesanan,200,OK,Baca 1-3,text,true,,5236,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=9347&p=1,10,0,2
+1797878787825,12,Cari Pesanan,200,OK,Baca 1-4,text,true,,15433,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=2988&p=1,9,0,2
+1797878788527,30,Cari Pesanan,200,OK,Baca 1-6,text,true,,5229,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=7794&p=1,28,0,3
+1797878788651,32,Cari Pesanan,200,OK,Baca 1-1,text,true,,15433,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=3656&p=1,29,0,2
+1797878788689,13,Cari Pesanan,200,OK,Baca 1-2,text,true,,15359,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=1334&p=1,10,0,3
+1797878788718,37,Checkout,200,OK,Tulis 2-1,text,true,,1983,355,1,8,http://localhost:8000/checkout.php,36,0,2
+1797878788718,37,Checkout,200,OK,Tulis 2-1,text,true,,1983,355,1,8,http://localhost:8000/checkout.php,36,0,2
+1797878788832,10,Cari Pesanan,200,OK,Baca 1-7,text,true,,15429,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=5848&p=1,8,0,2
+1797878789086,22,Cari Pesanan,200,OK,Baca 1-4,text,true,,15429,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=2613&p=1,20,0,2
+1797878789161,13,Cari Pesanan,200,OK,Baca 1-5,text,true,,5224,197,7,8,http://localhost:8000/pesanan.php?id_pelanggan=248&p=1,11,0,3
+1797878790066,11,Cari Pesanan,200,OK,Baca 1-3,text,true,,5236,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=2708&p=1,8,0,2
+1797878790283,10,Cari Pesanan,200,OK,Baca 1-5,text,true,,5225,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=5052&p=1,8,0,2
+1797878790378,10,Cari Pesanan,200,OK,Baca 1-6,text,true,,5225,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=4292&p=1,8,0,1
+1797878790588,6,Buka Checkout,200,OK,Tulis 2-1,text,true,,1920,177,1,8,http://localhost:8000/checkout.php,5,0,2
+1797878790588,6,Buka Checkout,200,OK,Tulis 2-1,text,true,,1920,177,1,8,http://localhost:8000/checkout.php,5,0,2
+1797878790758,14,Cari Pesanan,200,OK,Baca 1-4,text,true,,15429,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=7271&p=1,10,0,2
+1797878791298,11,Cari Pesanan,200,OK,Baca 1-2,text,true,,15355,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=3521&p=1,9,0,3
+1797878791322,11,Cari Pesanan,200,OK,Baca 1-1,text,true,,15428,197,7,8,http://localhost:8000/pesanan.php?id_pelanggan=591&p=1,8,0,2
+1797878791674,11,Cari Pesanan,200,OK,Baca 1-7,text,true,,15429,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=9309&p=1,9,0,2
+1797878792425,10,Cari Pesanan,200,OK,Baca 1-4,text,true,,15429,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=1339&p=1,7,0,1
+1797878792691,20,Cari Pesanan,200,OK,Baca 1-3,text,true,,5236,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=8384&p=1,18,0,2
+1797878792789,11,Cari Pesanan,200,OK,Baca 1-6,text,true,,5225,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=2392&p=1,9,0,2
+1797878793011,11,Cari Pesanan,200,OK,Baca 1-5,text,true,,5225,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=1647&p=1,9,0,3
+1797878793041,38,Checkout,200,OK,Tulis 2-1,text,true,,1983,356,1,8,http://localhost:8000/checkout.php,37,0,2
+1797878793041,38,Checkout,200,OK,Tulis 2-1,text,true,,1983,356,1,8,http://localhost:8000/checkout.php,37,0,2
+1797878793453,10,Cari Pesanan,200,OK,Baca 1-1,text,true,,15428,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=2192&p=1,8,0,2
+1797878793912,11,Cari Pesanan,200,OK,Baca 1-4,text,true,,15428,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=1131&p=1,8,0,3
+1797878793991,11,Cari Pesanan,200,OK,Baca 1-2,text,true,,15354,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=5499&p=1,8,0,2
+1797878794111,10,Cari Pesanan,200,OK,Baca 1-7,text,true,,15428,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=9600&p=1,8,0,2
+1797878794276,6,Buka Checkout,200,OK,Tulis 2-1,text,true,,1920,177,1,8,http://localhost:8000/checkout.php,5,0,1
+1797878794276,6,Buka Checkout,200,OK,Tulis 2-1,text,true,,1920,177,1,8,http://localhost:8000/checkout.php,5,0,1
+1797878794769,14,Cari Pesanan,200,OK,Baca 1-6,text,true,,5224,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=6336&p=1,11,0,4
+1797878794992,12,Cari Pesanan,200,OK,Baca 1-5,text,true,,5224,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=3791&p=1,9,0,2
+1797878795050,22,Cari Pesanan,200,OK,Baca 1-2,text,true,,15354,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=9952&p=1,19,0,2
+1797878795587,33,Cari Pesanan,200,OK,Baca 1-1,text,true,,15428,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=9385&p=1,30,0,2
+1797878795625,12,Cari Pesanan,200,OK,Baca 1-3,text,true,,5236,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=5119&p=1,9,0,2
+1797878795638,29,Cari Pesanan,200,OK,Baca 1-4,text,true,,15428,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=3579&p=1,26,0,3
+1797878795742,12,Cari Pesanan,200,OK,Baca 1-7,text,true,,15428,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=6143&p=1,10,0,3
+1797878796330,12,Cari Pesanan,200,OK,Baca 1-2,text,true,,15353,197,7,8,http://localhost:8000/pesanan.php?id_pelanggan=299&p=1,9,0,3
+1797878796707,11,Cari Pesanan,200,OK,Baca 1-6,text,true,,5224,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=5041&p=1,9,0,2
+1797878796868,17,Checkout,200,OK,Tulis 2-1,text,true,,1983,355,1,8,http://localhost:8000/checkout.php,16,0,2
+1797878796868,17,Checkout,200,OK,Tulis 2-1,text,true,,1983,355,1,8,http://localhost:8000/checkout.php,16,0,2
+1797878797483,10,Cari Pesanan,200,OK,Baca 1-5,text,true,,5220,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=3943&p=1,7,0,2
+1797878797513,13,Cari Pesanan,200,OK,Baca 1-4,text,true,,15424,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=6930&p=1,11,0,4
+1797878797646,13,Cari Pesanan,200,OK,Baca 1-1,text,true,,15424,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=9870&p=1,11,0,4
+1797878797887,33,Cari Pesanan,200,OK,Baca 1-7,text,true,,15424,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=2730&p=1,31,0,1
+1797878798374,13,Cari Pesanan,200,OK,Baca 1-3,text,true,,5236,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=4919&p=1,11,0,3
+1797878798772,26,Cari Pesanan,200,OK,Baca 1-2,text,true,,15350,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=4139&p=1,23,0,3
+1797878798846,11,Cari Pesanan,200,OK,Baca 1-1,text,true,,15424,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=6527&p=1,8,0,2
+1797878799060,11,Cari Pesanan,200,OK,Baca 1-5,text,true,,5220,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=6466&p=1,9,0,2
+1797878799232,7,Buka Checkout,200,OK,Tulis 2-1,text,true,,1920,177,1,8,http://localhost:8000/checkout.php,5,0,3
+1797878799232,7,Buka Checkout,200,OK,Tulis 2-1,text,true,,1920,177,1,8,http://localhost:8000/checkout.php,5,0,3
+1797878799245,12,Cari Pesanan,200,OK,Baca 1-6,text,true,,5220,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=1930&p=1,10,0,3
+1797878799831,10,Cari Pesanan,200,OK,Baca 1-7,text,true,,15424,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=3108&p=1,8,0,2
+1797878800260,11,Cari Pesanan,200,OK,Baca 1-4,text,true,,15424,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=9949&p=1,9,0,2
+1797878800712,11,Cari Pesanan,200,OK,Baca 1-3,text,true,,5236,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=1642&p=1,9,0,3
+1797878801537,11,Cari Pesanan,200,OK,Baca 1-7,text,true,,15424,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=7392&p=1,9,0,2
+1797878801580,11,Cari Pesanan,200,OK,Baca 1-6,text,true,,5220,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=8805&p=1,8,0,3
+1797878801606,16,Checkout,200,OK,Tulis 2-1,text,true,,1983,356,1,8,http://localhost:8000/checkout.php,15,0,2
+1797878801606,16,Checkout,200,OK,Tulis 2-1,text,true,,1983,356,1,8,http://localhost:8000/checkout.php,15,0,2
+1797878801685,24,Cari Pesanan,200,OK,Baca 1-4,text,true,,15422,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=1191&p=1,22,0,2
+1797878801687,32,Cari Pesanan,200,OK,Baca 1-2,text,true,,15348,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=1977&p=1,30,0,3
+1797878801720,9,Cari Pesanan,200,OK,Baca 1-1,text,true,,15421,197,7,8,http://localhost:8000/pesanan.php?id_pelanggan=528&p=1,7,0,2
+1797878801791,11,Cari Pesanan,200,OK,Baca 1-5,text,true,,5218,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=6568&p=1,9,0,2
+1797878802768,14,Cari Pesanan,200,OK,Baca 1-3,text,true,,5236,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=3614&p=1,10,0,5
+1797878802893,11,Cari Pesanan,200,OK,Baca 1-2,text,true,,15348,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=1071&p=1,9,0,2
+1797878802902,33,Cari Pesanan,200,OK,Baca 1-1,text,true,,15422,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=4102&p=1,31,0,1
+1797878802962,8,Buka Checkout,200,OK,Tulis 2-1,text,true,,1920,177,1,8,http://localhost:8000/checkout.php,7,0,3
+1797878802962,8,Buka Checkout,200,OK,Tulis 2-1,text,true,,1920,177,1,8,http://localhost:8000/checkout.php,7,0,3
+1797878803304,9,Cari Pesanan,200,OK,Baca 1-5,text,true,,5218,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=4051&p=1,7,0,2
+1797878803776,10,Cari Pesanan,200,OK,Baca 1-6,text,true,,5218,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=9110&p=1,8,0,1
+1797878803815,10,Cari Pesanan,200,OK,Baca 1-3,text,true,,5236,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=6838&p=1,7,0,2
+1797878804126,12,Cari Pesanan,200,OK,Baca 1-7,text,true,,15421,197,7,8,http://localhost:8000/pesanan.php?id_pelanggan=285&p=1,10,0,3
+1797878804405,32,Cari Pesanan,200,OK,Baca 1-5,text,true,,5218,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=7437&p=1,30,0,2
+1797878804520,9,Cari Pesanan,200,OK,Baca 1-4,text,true,,15422,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=9311&p=1,7,0,2
+1797878804663,11,Cari Pesanan,200,OK,Baca 1-2,text,true,,15348,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=9613&p=1,9,0,4
+1797878805122,32,Cari Pesanan,200,OK,Baca 1-6,text,true,,5218,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=7791&p=1,30,0,3
+1797878805152,38,Checkout,200,OK,Tulis 2-1,text,true,,1983,356,1,8,http://localhost:8000/checkout.php,37,0,2
+1797878805152,38,Checkout,200,OK,Tulis 2-1,text,true,,1983,356,1,8,http://localhost:8000/checkout.php,37,0,2
+1797878805422,28,Cari Pesanan,200,OK,Baca 1-7,text,true,,15422,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=9675&p=1,26,0,2
+1797878805833,11,Cari Pesanan,200,OK,Baca 1-2,text,true,,15348,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=2823&p=1,8,0,1
+1797878805879,10,Cari Pesanan,200,OK,Baca 1-1,text,true,,15422,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=8531&p=1,8,0,3
+1797878806071,11,Cari Pesanan,200,OK,Baca 1-4,text,true,,15422,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=4557&p=1,9,0,2
+1797878806251,10,Cari Pesanan,200,OK,Baca 1-5,text,true,,5217,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=6965&p=1,8,0,2
+1797878806261,10,Cari Pesanan,200,OK,Baca 1-3,text,true,,5236,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=1358&p=1,8,0,1
+1797878806706,12,Cari Pesanan,200,OK,Baca 1-7,text,true,,15422,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=7078&p=1,10,0,3
+1797878806942,11,Cari Pesanan,200,OK,Baca 1-2,text,true,,15348,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=9294&p=1,9,0,2
+1797878806949,11,Cari Pesanan,200,OK,Baca 1-6,text,true,,5217,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=3376&p=1,9,0,2
+1797878807010,7,Buka Checkout,200,OK,Tulis 2-1,text,true,,1920,177,1,8,http://localhost:8000/checkout.php,6,0,3
+1797878807010,7,Buka Checkout,200,OK,Tulis 2-1,text,true,,1920,177,1,8,http://localhost:8000/checkout.php,6,0,3
+1797878807285,10,Cari Pesanan,200,OK,Baca 1-5,text,true,,5216,197,7,8,http://localhost:8000/pesanan.php?id_pelanggan=672&p=1,8,0,2
+1797878807296,32,Cari Pesanan,200,OK,Baca 1-3,text,true,,5236,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=9505&p=1,29,0,2
+1797878807750,29,Cari Pesanan,200,OK,Baca 1-1,text,true,,15422,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=4111&p=1,26,0,1
+1797878808098,27,Cari Pesanan,200,OK,Baca 1-2,text,true,,15347,197,7,8,http://localhost:8000/pesanan.php?id_pelanggan=280&p=1,25,0,2
+1797878808622,17,Checkout,200,OK,Tulis 2-1,text,true,,1983,356,1,8,http://localhost:8000/checkout.php,16,0,2
+1797878808622,17,Checkout,200,OK,Tulis 2-1,text,true,,1983,356,1,8,http://localhost:8000/checkout.php,16,0,2
+1797878808671,29,Cari Pesanan,200,OK,Baca 1-6,text,true,,5216,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=9535&p=1,27,0,2
+1797878808892,11,Cari Pesanan,200,OK,Baca 1-4,text,true,,15421,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=8259&p=1,9,0,2
+1797878808909,12,Cari Pesanan,200,OK,Baca 1-1,text,true,,15421,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=6462&p=1,9,0,2
+1797878809641,28,Cari Pesanan,200,OK,Baca 1-7,text,true,,15421,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=6656&p=1,26,0,2
+1797878809708,13,Cari Pesanan,200,OK,Baca 1-2,text,true,,15347,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=9386&p=1,10,0,2
+1797878810137,6,Buka Checkout,200,OK,Tulis 2-1,text,true,,1920,177,1,8,http://localhost:8000/checkout.php,5,0,2
+1797878810137,6,Buka Checkout,200,OK,Tulis 2-1,text,true,,1920,177,1,8,http://localhost:8000/checkout.php,5,0,2
+1797878810176,12,Cari Pesanan,200,OK,Baca 1-5,text,true,,5216,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=4273&p=1,9,0,2
+1797878810291,12,Cari Pesanan,200,OK,Baca 1-3,text,true,,5236,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=8529&p=1,10,0,3
+1797878810320,13,Cari Pesanan,200,OK,Baca 1-6,text,true,,5216,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=3235&p=1,10,0,4
+1797878810754,11,Cari Pesanan,200,OK,Baca 1-1,text,true,,15421,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=2961&p=1,9,0,3
+1797878811201,34,Cari Pesanan,200,OK,Baca 1-7,text,true,,15421,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=1363&p=1,32,0,3
+1797878811223,25,Checkout,200,OK,Tulis 2-1,text,true,,1983,356,1,8,http://localhost:8000/checkout.php,24,0,2
+1797878811223,25,Checkout,200,OK,Tulis 2-1,text,true,,1983,356,1,8,http://localhost:8000/checkout.php,24,0,2
+1797878811285,11,Cari Pesanan,200,OK,Baca 1-2,text,true,,15347,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=1535&p=1,8,0,2
+1797878811461,11,Cari Pesanan,200,OK,Baca 1-4,text,true,,15421,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=4752&p=1,9,0,3
+1797878811814,11,Cari Pesanan,200,OK,Baca 1-3,text,true,,5236,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=2127&p=1,9,0,3
+1797878812134,10,Cari Pesanan,200,OK,Baca 1-6,text,true,,5216,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=2946&p=1,7,0,2
+1797878812824,11,Cari Pesanan,200,OK,Baca 1-1,text,true,,15421,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=7499&p=1,9,0,2
+1797878812935,20,Cari Pesanan,200,OK,Baca 1-7,text,true,,15421,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=7682&p=1,18,0,2
+1797878813034,10,Cari Pesanan,200,OK,Baca 1-5,text,true,,5216,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=1121&p=1,7,0,2
+1797878813238,6,Buka Checkout,200,OK,Tulis 2-1,text,true,,1920,177,1,8,http://localhost:8000/checkout.php,5,0,2
+1797878813238,6,Buka Checkout,200,OK,Tulis 2-1,text,true,,1920,177,1,8,http://localhost:8000/checkout.php,5,0,2
+1797878813877,10,Cari Pesanan,200,OK,Baca 1-4,text,true,,15421,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=6759&p=1,8,0,2
+1797878814056,10,Cari Pesanan,200,OK,Baca 1-7,text,true,,15421,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=5733&p=1,7,0,2
+1797878814128,37,Cari Pesanan,200,OK,Baca 1-3,text,true,,5235,197,7,8,http://localhost:8000/pesanan.php?id_pelanggan=670&p=1,34,0,3
+1797878814185,10,Cari Pesanan,200,OK,Baca 1-2,text,true,,15347,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=1040&p=1,7,0,2
+1797878814564,16,Cari Pesanan,200,OK,Baca 1-6,text,true,,5216,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=8298&p=1,13,0,3
+1797878814892,10,Cari Pesanan,200,OK,Baca 1-5,text,true,,5216,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=8049&p=1,8,0,2
+1797878814949,9,Cari Pesanan,200,OK,Baca 1-1,text,true,,15421,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=8241&p=1,7,0,2
+1797878815399,29,Cari Pesanan,200,OK,Baca 1-3,text,true,,5236,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=2468&p=1,27,0,2
+1797878815506,18,Checkout,200,OK,Tulis 2-1,text,true,,1983,356,1,8,http://localhost:8000/checkout.php,17,0,2
+1797878815506,18,Checkout,200,OK,Tulis 2-1,text,true,,1983,356,1,8,http://localhost:8000/checkout.php,17,0,2
+1797878815598,9,Cari Pesanan,200,OK,Baca 1-2,text,true,,15344,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=7026&p=1,7,0,2
+1797878816204,36,Cari Pesanan,200,OK,Baca 1-4,text,true,,15418,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=5093&p=1,34,0,3
+1797878816207,41,Cari Pesanan,200,OK,Baca 1-7,text,true,,15418,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=9694&p=1,38,0,2
+1797878816347,31,Cari Pesanan,200,OK,Baca 1-6,text,true,,5213,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=3711&p=1,29,0,2
+1797878816477,10,Cari Pesanan,200,OK,Baca 1-1,text,true,,15418,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=6366&p=1,7,0,1
+1797878816829,10,Cari Pesanan,200,OK,Baca 1-5,text,true,,5213,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=5819&p=1,8,0,3
+1797878817322,30,Cari Pesanan,200,OK,Baca 1-4,text,true,,15418,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=3029&p=1,27,0,2
+1797878817462,12,Cari Pesanan,200,OK,Baca 1-7,text,true,,15418,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=7333&p=1,10,0,4
+1797878817881,11,Cari Pesanan,200,OK,Baca 1-2,text,true,,15344,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=6011&p=1,8,0,2
+1797878817989,12,Cari Pesanan,200,OK,Baca 1-3,text,true,,5236,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=3488&p=1,10,0,1
+1797878818371,11,Cari Pesanan,200,OK,Baca 1-4,text,true,,15418,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=7869&p=1,8,0,2
+1797878818509,6,Buka Checkout,200,OK,Tulis 2-1,text,true,,1920,177,1,8,http://localhost:8000/checkout.php,5,0,2
+1797878818509,6,Buka Checkout,200,OK,Tulis 2-1,text,true,,1920,177,1,8,http://localhost:8000/checkout.php,5,0,2
+1797878818945,10,Cari Pesanan,200,OK,Baca 1-5,text,true,,5213,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=2939&p=1,8,0,3
+1797878819247,28,Cari Pesanan,200,OK,Baca 1-3,text,true,,5236,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=8589&p=1,26,0,3
+1797878819291,32,Cari Pesanan,200,OK,Baca 1-2,text,true,,15344,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=1620&p=1,29,0,3
+1797878819333,10,Cari Pesanan,200,OK,Baca 1-7,text,true,,15418,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=8498&p=1,8,0,2
+1797878819342,15,Cari Pesanan,200,OK,Baca 1-6,text,true,,5213,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=6588&p=1,10,0,2
+1797878819484,26,Cari Pesanan,200,OK,Baca 1-1,text,true,,15418,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=8586&p=1,24,0,2
+1797878819882,13,Cari Pesanan,200,OK,Baca 1-4,text,true,,15418,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=8448&p=1,10,0,2
+1797878820152,29,Cari Pesanan,200,OK,Baca 1-5,text,true,,5212,197,7,8,http://localhost:8000/pesanan.php?id_pelanggan=441&p=1,26,0,2
+1797878820571,9,Cari Pesanan,200,OK,Baca 1-6,text,true,,5213,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=3860&p=1,7,0,1
+1797878820716,18,Checkout,200,OK,Tulis 2-1,text,true,,1983,356,1,8,http://localhost:8000/checkout.php,17,0,2
+1797878820716,18,Checkout,200,OK,Tulis 2-1,text,true,,1983,356,1,8,http://localhost:8000/checkout.php,17,0,2
+1797878821385,33,Cari Pesanan,200,OK,Baca 1-3,text,true,,5236,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=5073&p=1,31,0,2
+1797878821541,11,Cari Pesanan,200,OK,Baca 1-4,text,true,,15418,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=6226&p=1,9,0,2
+1797878821544,15,Cari Pesanan,200,OK,Baca 1-7,text,true,,15418,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=1573&p=1,13,0,2
+1797878821817,6,Buka Checkout,200,OK,Tulis 2-1,text,true,,1920,177,1,8,http://localhost:8000/checkout.php,5,0,2
+1797878821817,6,Buka Checkout,200,OK,Tulis 2-1,text,true,,1920,177,1,8,http://localhost:8000/checkout.php,5,0,2
+1797878821998,13,Cari Pesanan,200,OK,Baca 1-2,text,true,,15344,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=8671&p=1,11,0,3
+1797878822104,11,Cari Pesanan,200,OK,Baca 1-1,text,true,,15418,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=6964&p=1,8,0,2
+1797878822276,10,Cari Pesanan,200,OK,Baca 1-6,text,true,,5213,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=8082&p=1,8,0,2
+1797878822899,10,Cari Pesanan,200,OK,Baca 1-5,text,true,,5213,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=8913&p=1,7,0,1
+1797878822975,43,Checkout,200,OK,Tulis 2-1,text,true,,1983,356,1,8,http://localhost:8000/checkout.php,42,0,2
+1797878822975,43,Checkout,200,OK,Tulis 2-1,text,true,,1983,356,1,8,http://localhost:8000/checkout.php,42,0,2
+1797878823577,10,Cari Pesanan,200,OK,Baca 1-4,text,true,,15415,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=3820&p=1,8,0,2
+1797878824194,12,Cari Pesanan,200,OK,Baca 1-3,text,true,,5236,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=8152&p=1,9,0,3
+1797878824358,13,Cari Pesanan,200,OK,Baca 1-2,text,true,,15340,197,7,8,http://localhost:8000/pesanan.php?id_pelanggan=884&p=1,8,0,2
+1797878824383,9,Cari Pesanan,200,OK,Baca 1-7,text,true,,15415,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=1189&p=1,7,0,2
+1797878824461,25,Cari Pesanan,200,OK,Baca 1-1,text,true,,15415,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=3668&p=1,23,0,2
+1797878824792,11,Cari Pesanan,200,OK,Baca 1-6,text,true,,5210,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=3308&p=1,9,0,2
+1797878825273,6,Buka Checkout,200,OK,Tulis 2-1,text,true,,1920,177,1,8,http://localhost:8000/checkout.php,5,0,1
+1797878825273,6,Buka Checkout,200,OK,Tulis 2-1,text,true,,1920,177,1,8,http://localhost:8000/checkout.php,5,0,1
+1797878825356,12,Cari Pesanan,200,OK,Baca 1-4,text,true,,15415,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=6207&p=1,8,0,2
+1797878825812,37,Cari Pesanan,200,OK,Baca 1-5,text,true,,5210,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=9595&p=1,34,0,3
+1797878826066,30,Cari Pesanan,200,OK,Baca 1-6,text,true,,5210,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=2995&p=1,27,0,2
+1797878826131,9,Cari Pesanan,200,OK,Baca 1-7,text,true,,15415,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=2271&p=1,7,0,2
+1797878826386,9,Cari Pesanan,200,OK,Baca 1-2,text,true,,15341,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=3005&p=1,7,0,2
+1797878826780,13,Cari Pesanan,200,OK,Baca 1-3,text,true,,5236,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=3932&p=1,10,0,3
+1797878826929,14,Cari Pesanan,200,OK,Baca 1-1,text,true,,15415,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=3394&p=1,11,0,4
+1797878827649,12,Cari Pesanan,200,OK,Baca 1-5,text,true,,5209,197,7,8,http://localhost:8000/pesanan.php?id_pelanggan=511&p=1,11,0,3
+1797878827808,11,Cari Pesanan,200,OK,Baca 1-2,text,true,,15341,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=5766&p=1,8,0,2
+1797878827960,14,Cari Pesanan,200,OK,Baca 1-3,text,true,,5236,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=5000&p=1,12,0,2
+1797878828057,13,Cari Pesanan,200,OK,Baca 1-4,text,true,,15415,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=1928&p=1,11,0,3
+1797878828059,29,Checkout,200,OK,Tulis 2-1,text,true,,1983,356,1,8,http://localhost:8000/checkout.php,27,0,3
+1797878828059,29,Checkout,200,OK,Tulis 2-1,text,true,,1983,356,1,8,http://localhost:8000/checkout.php,27,0,3
+1797878828488,11,Cari Pesanan,200,OK,Baca 1-7,text,true,,15413,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=2772&p=1,8,0,2
+1797878828643,11,Cari Pesanan,200,OK,Baca 1-6,text,true,,5208,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=6554&p=1,9,0,2
+1797878828788,9,Cari Pesanan,200,OK,Baca 1-5,text,true,,5208,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=8209&p=1,7,0,2
+1797878829204,36,Cari Pesanan,200,OK,Baca 1-1,text,true,,15413,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=7380&p=1,33,0,2
+1797878829411,10,Cari Pesanan,200,OK,Baca 1-3,text,true,,5236,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=4537&p=1,8,0,2
+1797878829731,9,Cari Pesanan,200,OK,Baca 1-6,text,true,,5208,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=9362&p=1,7,0,2
+1797878830076,6,Buka Checkout,200,OK,Tulis 2-1,text,true,,1920,177,1,8,http://localhost:8000/checkout.php,5,0,2
+1797878830076,6,Buka Checkout,200,OK,Tulis 2-1,text,true,,1920,177,1,8,http://localhost:8000/checkout.php,5,0,2
+1797878830354,11,Cari Pesanan,200,OK,Baca 1-4,text,true,,15413,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=8519&p=1,8,0,2
+1797878830591,10,Cari Pesanan,200,OK,Baca 1-7,text,true,,15413,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=6732&p=1,8,0,2
+1797878830732,10,Cari Pesanan,200,OK,Baca 1-2,text,true,,15339,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=7467&p=1,7,0,2
+1797878831071,11,Cari Pesanan,200,OK,Baca 1-5,text,true,,5208,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=5181&p=1,8,0,2
+1797878831287,31,Cari Pesanan,200,OK,Baca 1-3,text,true,,5236,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=5237&p=1,29,0,2
+1797878831638,11,Cari Pesanan,200,OK,Baca 1-4,text,true,,15413,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=5751&p=1,8,0,2
+1797878831679,10,Cari Pesanan,200,OK,Baca 1-7,text,true,,15413,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=6946&p=1,8,0,3
+1797878831862,34,Cari Pesanan,200,OK,Baca 1-2,text,true,,15339,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=8753&p=1,32,0,2
+1797878832138,23,Cari Pesanan,200,OK,Baca 1-1,text,true,,15413,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=3184&p=1,20,0,3
+1797878832148,23,Cari Pesanan,200,OK,Baca 1-6,text,true,,5207,197,7,8,http://localhost:8000/pesanan.php?id_pelanggan=813&p=1,21,0,2
+1797878832550,34,Checkout,200,OK,Tulis 2-1,text,true,,1983,356,1,8,http://localhost:8000/checkout.php,33,0,2
+1797878832550,34,Checkout,200,OK,Tulis 2-1,text,true,,1983,356,1,8,http://localhost:8000/checkout.php,33,0,2
+1797878832844,30,Cari Pesanan,200,OK,Baca 1-3,text,true,,5236,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=3851&p=1,28,0,1
+1797878833102,21,Cari Pesanan,200,OK,Baca 1-7,text,true,,15412,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=4483&p=1,18,0,2
+1797878833198,34,Cari Pesanan,200,OK,Baca 1-5,text,true,,5207,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=5164&p=1,32,0,2
+1797878833313,11,Cari Pesanan,200,OK,Baca 1-6,text,true,,5207,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=5864&p=1,9,0,3
+1797878833467,33,Cari Pesanan,200,OK,Baca 1-4,text,true,,15412,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=9692&p=1,31,0,1
+1797878833932,6,Buka Checkout,200,OK,Tulis 2-1,text,true,,1920,177,1,8,http://localhost:8000/checkout.php,5,0,2
+1797878833932,6,Buka Checkout,200,OK,Tulis 2-1,text,true,,1920,177,1,8,http://localhost:8000/checkout.php,5,0,2
+1797878834075,12,Cari Pesanan,200,OK,Baca 1-2,text,true,,15338,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=3158&p=1,9,0,3
+1797878834317,11,Cari Pesanan,200,OK,Baca 1-3,text,true,,5236,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=9348&p=1,9,0,2
+1797878834698,10,Cari Pesanan,200,OK,Baca 1-1,text,true,,15412,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=5574&p=1,7,0,2
+1797878835063,20,Checkout,200,OK,Tulis 2-1,text,true,,1983,355,1,8,http://localhost:8000/checkout.php,19,0,3
+1797878835063,20,Checkout,200,OK,Tulis 2-1,text,true,,1983,355,1,8,http://localhost:8000/checkout.php,19,0,3
+1797878835179,10,Cari Pesanan,200,OK,Baca 1-7,text,true,,15410,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=4617&p=1,8,0,2
+1797878835529,27,Cari Pesanan,200,OK,Baca 1-2,text,true,,15336,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=1155&p=1,25,0,3
+1797878835691,11,Cari Pesanan,200,OK,Baca 1-5,text,true,,5206,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=5673&p=1,8,0,2
+1797878835871,28,Cari Pesanan,200,OK,Baca 1-1,text,true,,15410,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=2677&p=1,26,0,1
+1797878836313,10,Cari Pesanan,200,OK,Baca 1-6,text,true,,5206,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=5946&p=1,8,0,3
+1797878836336,12,Cari Pesanan,200,OK,Baca 1-4,text,true,,15410,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=9103&p=1,9,0,3
+1797878836926,12,Cari Pesanan,200,OK,Baca 1-3,text,true,,5236,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=4131&p=1,9,0,2
+1797878836943,32,Cari Pesanan,200,OK,Baca 1-2,text,true,,15336,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=4520&p=1,30,0,2
+1797878836987,11,Cari Pesanan,200,OK,Baca 1-1,text,true,,15410,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=5610&p=1,8,0,2
+1797878837323,11,Cari Pesanan,200,OK,Baca 1-7,text,true,,15410,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=1863&p=1,9,0,2
+1797878837628,11,Cari Pesanan,200,OK,Baca 1-6,text,true,,5206,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=3168&p=1,9,0,3
+1797878837854,7,Buka Checkout,200,OK,Tulis 2-1,text,true,,1920,177,1,8,http://localhost:8000/checkout.php,6,0,2
+1797878837854,7,Buka Checkout,200,OK,Tulis 2-1,text,true,,1920,177,1,8,http://localhost:8000/checkout.php,6,0,2
+1797878837963,12,Cari Pesanan,200,OK,Baca 1-4,text,true,,15410,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=4230&p=1,10,0,3
+1797878838111,10,Cari Pesanan,200,OK,Baca 1-5,text,true,,5206,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=4162&p=1,8,0,3
+1797878838772,35,Cari Pesanan,200,OK,Baca 1-1,text,true,,15410,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=1712&p=1,33,0,2
+1797878839372,29,Cari Pesanan,200,OK,Baca 1-2,text,true,,15336,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=9722&p=1,27,0,2
+1797878839474,12,Cari Pesanan,200,OK,Baca 1-4,text,true,,15410,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=4223&p=1,9,0,3
+1797878839716,10,Cari Pesanan,200,OK,Baca 1-7,text,true,,15410,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=6647&p=1,7,0,2
+1797878839788,18,Cari Pesanan,200,OK,Baca 1-3,text,true,,5236,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=2889&p=1,16,0,1
+1797878840116,35,Cari Pesanan,200,OK,Baca 1-5,text,true,,5206,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=3255&p=1,33,0,3
+1797878840139,44,Cari Pesanan,200,OK,Baca 1-6,text,true,,5206,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=8662&p=1,41,0,2
+1797878840394,29,Checkout,200,OK,Tulis 2-1,text,true,,1983,356,1,8,http://localhost:8000/checkout.php,29,0,3
+1797878840394,29,Checkout,200,OK,Tulis 2-1,text,true,,1983,356,1,8,http://localhost:8000/checkout.php,29,0,3
+1797878841024,33,Cari Pesanan,200,OK,Baca 1-4,text,true,,15412,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=3267&p=1,31,0,2
+1797878841124,13,Cari Pesanan,200,OK,Baca 1-2,text,true,,15338,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=6749&p=1,11,0,3
+1797878841656,30,Cari Pesanan,200,OK,Baca 1-6,text,true,,5209,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=1739&p=1,27,0,2
+1797878841805,10,Cari Pesanan,200,OK,Baca 1-1,text,true,,15412,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=1683&p=1,8,0,2
+1797878841953,28,Cari Pesanan,200,OK,Baca 1-3,text,true,,5236,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=9599&p=1,26,0,3
+1797878842295,11,Cari Pesanan,200,OK,Baca 1-7,text,true,,15412,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=8942&p=1,9,0,3
+1797878842761,13,Cari Pesanan,200,OK,Baca 1-4,text,true,,15412,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=4006&p=1,11,0,2
+1797878842785,21,Cari Pesanan,200,OK,Baca 1-5,text,true,,5209,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=5258&p=1,19,0,2
+1797878842814,23,Cari Pesanan,200,OK,Baca 1-2,text,true,,15338,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=2562&p=1,21,0,3
+1797878843060,7,Buka Checkout,200,OK,Tulis 2-1,text,true,,1920,177,1,8,http://localhost:8000/checkout.php,6,0,2
+1797878843060,7,Buka Checkout,200,OK,Tulis 2-1,text,true,,1920,177,1,8,http://localhost:8000/checkout.php,6,0,2
+1797878843364,13,Cari Pesanan,200,OK,Baca 1-3,text,true,,5236,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=9880&p=1,11,0,4
+1797878843598,11,Cari Pesanan,200,OK,Baca 1-1,text,true,,15412,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=6458&p=1,8,0,2
+1797878843966,33,Cari Pesanan,200,OK,Baca 1-7,text,true,,15412,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=3027&p=1,30,0,5
+1797878844059,32,Cari Pesanan,200,OK,Baca 1-2,text,true,,15338,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=3777&p=1,29,0,3
+1797878844234,26,Cari Pesanan,200,OK,Baca 1-5,text,true,,5209,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=3774&p=1,25,0,2
+1797878844312,12,Cari Pesanan,200,OK,Baca 1-4,text,true,,15411,197,7,8,http://localhost:8000/pesanan.php?id_pelanggan=858&p=1,10,0,3
+1797878844485,25,Cari Pesanan,200,OK,Baca 1-6,text,true,,5209,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=7593&p=1,23,0,2
+1797878844718,26,Cari Pesanan,200,OK,Baca 1-3,text,true,,5236,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=5866&p=1,24,0,2
+1797878845124,11,Cari Pesanan,200,OK,Baca 1-7,text,true,,15412,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=2408&p=1,9,0,2
+1797878845230,19,Checkout,200,OK,Tulis 2-1,text,true,,1983,356,1,8,http://localhost:8000/checkout.php,18,0,2
+1797878845230,19,Checkout,200,OK,Tulis 2-1,text,true,,1983,356,1,8,http://localhost:8000/checkout.php,18,0,2
+1797878845501,11,Cari Pesanan,200,OK,Baca 1-4,text,true,,15414,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=2227&p=1,8,0,2
+1797878845731,32,Cari Pesanan,200,OK,Baca 1-1,text,true,,15412,196,7,8,http://localhost:8000/pesanan.php?id_pelanggan=67&p=1,30,0,2
+1797878846010,12,Cari Pesanan,200,OK,Baca 1-5,text,true,,5211,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=7291&p=1,9,0,2
+1797878846737,12,Cari Pesanan,200,OK,Baca 1-4,text,true,,15413,197,7,8,http://localhost:8000/pesanan.php?id_pelanggan=526&p=1,9,0,2
+1797878846806,19,Cari Pesanan,200,OK,Baca 1-6,text,true,,5210,197,7,8,http://localhost:8000/pesanan.php?id_pelanggan=996&p=1,17,0,2
+1797878846851,22,Cari Pesanan,200,OK,Baca 1-3,text,true,,5236,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=7744&p=1,20,0,2
+1797878846909,10,Cari Pesanan,200,OK,Baca 1-2,text,true,,15340,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=7164&p=1,8,0,2
+1797878847236,10,Cari Pesanan,200,OK,Baca 1-1,text,true,,15412,196,7,8,http://localhost:8000/pesanan.php?id_pelanggan=31&p=1,7,0,2
+1797878847511,14,Cari Pesanan,200,OK,Baca 1-7,text,true,,15414,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=6761&p=1,11,0,3
+1797878847677,11,Cari Pesanan,200,OK,Baca 1-5,text,true,,5211,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=9643&p=1,8,0,3
+1797878847991,7,Buka Checkout,200,OK,Tulis 2-1,text,true,,1920,177,1,8,http://localhost:8000/checkout.php,5,0,3
+1797878847991,7,Buka Checkout,200,OK,Tulis 2-1,text,true,,1920,177,1,8,http://localhost:8000/checkout.php,5,0,3
+1797878848618,33,Cari Pesanan,200,OK,Baca 1-1,text,true,,15414,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=7488&p=1,31,0,2
+1797878848829,25,Cari Pesanan,200,OK,Baca 1-5,text,true,,5211,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=7519&p=1,22,0,3
+1797878849222,13,Cari Pesanan,200,OK,Baca 1-3,text,true,,5235,197,7,8,http://localhost:8000/pesanan.php?id_pelanggan=604&p=1,10,0,2
+1797878849329,10,Cari Pesanan,200,OK,Baca 1-4,text,true,,15414,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=2421&p=1,9,0,3
+1797878849440,29,Cari Pesanan,200,OK,Baca 1-2,text,true,,15340,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=7724&p=1,27,0,1
+1797878849619,9,Cari Pesanan,200,OK,Baca 1-6,text,true,,5211,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=9768&p=1,7,0,2
+1797878849634,15,Checkout,200,OK,Tulis 2-1,text,true,,1983,356,1,8,http://localhost:8000/checkout.php,14,0,2
+1797878849634,15,Checkout,200,OK,Tulis 2-1,text,true,,1983,356,1,8,http://localhost:8000/checkout.php,14,0,2
+1797878850135,20,Cari Pesanan,200,OK,Baca 1-7,text,true,,15416,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=7182&p=1,18,0,2
+1797878850180,13,Cari Pesanan,200,OK,Baca 1-5,text,true,,5213,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=1827&p=1,11,0,3
+1797878850677,12,Cari Pesanan,200,OK,Baca 1-3,text,true,,5236,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=5548&p=1,9,0,2
+1797878850725,8,Buka Checkout,200,OK,Tulis 2-1,text,true,,1920,177,1,8,http://localhost:8000/checkout.php,6,0,2
+1797878850725,8,Buka Checkout,200,OK,Tulis 2-1,text,true,,1920,177,1,8,http://localhost:8000/checkout.php,6,0,2
+1797878850895,10,Cari Pesanan,200,OK,Baca 1-2,text,true,,15342,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=9063&p=1,7,0,2
+1797878851037,11,Cari Pesanan,200,OK,Baca 1-1,text,true,,15416,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=9259&p=1,8,0,3
+1797878851520,10,Cari Pesanan,200,OK,Baca 1-4,text,true,,15416,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=3397&p=1,8,0,2
+1797878851642,11,Cari Pesanan,200,OK,Baca 1-5,text,true,,5213,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=8835&p=1,8,0,2
+1797878851787,28,Cari Pesanan,200,OK,Baca 1-7,text,true,,15416,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=6260&p=1,25,0,2
+1797878852252,10,Cari Pesanan,200,OK,Baca 1-3,text,true,,5236,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=5444&p=1,7,0,1
+1797878852294,30,Checkout,200,OK,Tulis 2-1,text,true,,1983,356,1,8,http://localhost:8000/checkout.php,29,0,3
+1797878852294,30,Checkout,200,OK,Tulis 2-1,text,true,,1983,356,1,8,http://localhost:8000/checkout.php,29,0,3
+1797878852341,10,Cari Pesanan,200,OK,Baca 1-6,text,true,,5215,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=8940&p=1,7,0,1
+1797878852631,34,Cari Pesanan,200,OK,Baca 1-1,text,true,,15417,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=3901&p=1,31,0,3
+1797878853289,12,Cari Pesanan,200,OK,Baca 1-2,text,true,,15343,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=8040&p=1,9,0,2
+1797878853482,6,Buka Checkout,200,OK,Tulis 2-1,text,true,,1920,177,1,8,http://localhost:8000/checkout.php,5,0,3
+1797878853482,6,Buka Checkout,200,OK,Tulis 2-1,text,true,,1920,177,1,8,http://localhost:8000/checkout.php,5,0,3
+1797878853862,10,Cari Pesanan,200,OK,Baca 1-4,text,true,,15417,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=8816&p=1,8,0,2
+1797878854018,10,Cari Pesanan,200,OK,Baca 1-1,text,true,,15417,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=3941&p=1,8,0,2
+1797878854038,28,Cari Pesanan,200,OK,Baca 1-5,text,true,,5215,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=5090&p=1,26,0,2
+1797878854152,10,Cari Pesanan,200,OK,Baca 1-7,text,true,,15417,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=9080&p=1,8,0,3
+1797878854599,10,Cari Pesanan,200,OK,Baca 1-2,text,true,,15343,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=3258&p=1,7,0,2
+1797878854654,11,Cari Pesanan,200,OK,Baca 1-3,text,true,,5236,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=9621&p=1,8,0,2
+1797878854684,10,Cari Pesanan,200,OK,Baca 1-6,text,true,,5215,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=9425&p=1,8,0,2
+1797878855774,10,Cari Pesanan,200,OK,Baca 1-4,text,true,,15417,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=3904&p=1,8,0,2
+1797878855823,10,Cari Pesanan,200,OK,Baca 1-5,text,true,,5215,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=5588&p=1,8,0,2
+1797878856080,16,Checkout,200,OK,Tulis 2-1,text,true,,1983,356,1,8,http://localhost:8000/checkout.php,14,0,2
+1797878856080,16,Checkout,200,OK,Tulis 2-1,text,true,,1983,356,1,8,http://localhost:8000/checkout.php,14,0,2
+1797878856095,9,Cari Pesanan,200,OK,Baca 1-6,text,true,,5215,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=5209&p=1,8,0,3
+1797878856112,11,Cari Pesanan,200,OK,Baca 1-1,text,true,,15417,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=8450&p=1,9,0,3
+1797878856471,22,Cari Pesanan,200,OK,Baca 1-7,text,true,,15417,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=3571&p=1,19,0,2
+1797878857176,11,Cari Pesanan,200,OK,Baca 1-3,text,true,,5236,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=2901&p=1,9,0,2
+1797878857305,10,Cari Pesanan,200,OK,Baca 1-6,text,true,,5215,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=1128&p=1,7,0,1
+1797878857360,22,Cari Pesanan,200,OK,Baca 1-2,text,true,,15343,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=9518&p=1,19,0,2
+1797878857577,10,Cari Pesanan,200,OK,Baca 1-7,text,true,,15417,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=4807&p=1,8,0,2
+1797878858490,11,Cari Pesanan,200,OK,Baca 1-4,text,true,,15417,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=8228&p=1,9,0,2
+1797878858580,9,Cari Pesanan,200,OK,Baca 1-5,text,true,,5215,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=6646&p=1,8,0,2
+1797878858599,10,Cari Pesanan,200,OK,Baca 1-1,text,true,,15417,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=3445&p=1,7,0,2
+1797878858636,6,Buka Checkout,200,OK,Tulis 2-1,text,true,,1920,177,1,8,http://localhost:8000/checkout.php,5,0,2
+1797878858636,6,Buka Checkout,200,OK,Tulis 2-1,text,true,,1920,177,1,8,http://localhost:8000/checkout.php,5,0,2
+1797878858736,35,Cari Pesanan,200,OK,Baca 1-6,text,true,,5215,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=5321&p=1,33,0,2
+1797878859200,13,Cari Pesanan,200,OK,Baca 1-2,text,true,,15343,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=2041&p=1,10,0,4
+1797878859555,11,Cari Pesanan,200,OK,Baca 1-4,text,true,,15417,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=7436&p=1,8,0,2
+1797878859560,17,Cari Pesanan,200,OK,Baca 1-7,text,true,,15416,197,7,8,http://localhost:8000/pesanan.php?id_pelanggan=741&p=1,15,0,2
+1797878860046,11,Cari Pesanan,200,OK,Baca 1-3,text,true,,5236,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=7192&p=1,9,0,2
+1797878860430,35,Cari Pesanan,200,OK,Baca 1-1,text,true,,15417,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=8348&p=1,32,0,3
+1797878860873,16,Checkout,200,OK,Tulis 2-1,text,true,,1983,356,1,8,http://localhost:8000/checkout.php,15,0,3
+1797878860873,16,Checkout,200,OK,Tulis 2-1,text,true,,1983,356,1,8,http://localhost:8000/checkout.php,15,0,3
+1797878861572,33,Cari Pesanan,200,OK,Baca 1-5,text,true,,5215,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=1577&p=1,31,0,2
+1797878861696,10,Cari Pesanan,200,OK,Baca 1-6,text,true,,5215,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=7765&p=1,8,0,2
+1797878861989,10,Cari Pesanan,200,OK,Baca 1-7,text,true,,15417,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=3913&p=1,8,0,2
+1797878862182,31,Cari Pesanan,200,OK,Baca 1-2,text,true,,15343,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=2766&p=1,28,0,4
+1797878862214,30,Cari Pesanan,200,OK,Baca 1-4,text,true,,15417,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=4746&p=1,28,0,2
+1797878862494,11,Cari Pesanan,200,OK,Baca 1-3,text,true,,5236,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=7699&p=1,9,0,3
+1797878862760,7,Buka Checkout,200,OK,Tulis 2-1,text,true,,1920,177,1,8,http://localhost:8000/checkout.php,6,0,2
+1797878862760,7,Buka Checkout,200,OK,Tulis 2-1,text,true,,1920,177,1,8,http://localhost:8000/checkout.php,6,0,2
+1797878863180,10,Cari Pesanan,200,OK,Baca 1-1,text,true,,15417,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=8243&p=1,8,0,3
+1797878863214,35,Cari Pesanan,200,OK,Baca 1-5,text,true,,5215,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=3073&p=1,32,0,2
+1797878863243,36,Cari Pesanan,200,OK,Baca 1-6,text,true,,5214,197,7,8,http://localhost:8000/pesanan.php?id_pelanggan=423&p=1,34,0,3
+1797878863646,12,Cari Pesanan,200,OK,Baca 1-2,text,true,,15343,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=5134&p=1,10,0,4
+1797878863836,12,Cari Pesanan,200,OK,Baca 1-4,text,true,,15417,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=5724&p=1,9,0,3
+1797878864069,19,Checkout,200,OK,Tulis 2-1,text,true,,1983,356,1,8,http://localhost:8000/checkout.php,17,0,3
+1797878864069,19,Checkout,200,OK,Tulis 2-1,text,true,,1983,356,1,8,http://localhost:8000/checkout.php,17,0,3
+1797878864434,36,Cari Pesanan,200,OK,Baca 1-7,text,true,,15417,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=9955&p=1,33,0,2
+1797878865018,10,Cari Pesanan,200,OK,Baca 1-6,text,true,,5214,197,7,8,http://localhost:8000/pesanan.php?id_pelanggan=894&p=1,8,0,3
+1797878865393,11,Cari Pesanan,200,OK,Baca 1-3,text,true,,5235,197,7,8,http://localhost:8000/pesanan.php?id_pelanggan=932&p=1,9,0,2
+1797878865716,9,Cari Pesanan,200,OK,Baca 1-7,text,true,,15417,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=3254&p=1,8,0,3
+1797878865880,31,Cari Pesanan,200,OK,Baca 1-1,text,true,,15417,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=4091&p=1,29,0,2
+1797878866131,10,Cari Pesanan,200,OK,Baca 1-6,text,true,,5215,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=9893&p=1,7,0,2
+1797878866235,10,Cari Pesanan,200,OK,Baca 1-5,text,true,,5215,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=1848&p=1,8,0,2
+1797878866251,10,Cari Pesanan,200,OK,Baca 1-2,text,true,,15343,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=4656&p=1,8,0,2
+1797878866498,5,Buka Checkout,200,OK,Tulis 2-1,text,true,,1920,177,1,8,http://localhost:8000/checkout.php,5,0,2
+1797878866498,5,Buka Checkout,200,OK,Tulis 2-1,text,true,,1920,177,1,8,http://localhost:8000/checkout.php,5,0,2
+1797878866542,10,Cari Pesanan,200,OK,Baca 1-4,text,true,,15417,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=9968&p=1,8,0,2
+1797878867249,10,Cari Pesanan,200,OK,Baca 1-5,text,true,,5215,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=2232&p=1,7,0,2
+1797878867277,10,Cari Pesanan,200,OK,Baca 1-1,text,true,,15417,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=5478&p=1,8,0,3
+1797878867596,10,Cari Pesanan,200,OK,Baca 1-4,text,true,,15416,197,7,8,http://localhost:8000/pesanan.php?id_pelanggan=137&p=1,8,0,2
+1797878867711,17,Checkout,200,OK,Tulis 2-1,text,true,,1983,356,1,8,http://localhost:8000/checkout.php,15,0,2
+1797878867711,17,Checkout,200,OK,Tulis 2-1,text,true,,1983,356,1,8,http://localhost:8000/checkout.php,15,0,2
+1797878867931,10,Cari Pesanan,200,OK,Baca 1-3,text,true,,5236,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=7570&p=1,8,0,2
+1797878868025,13,Cari Pesanan,200,OK,Baca 1-7,text,true,,15417,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=5834&p=1,10,0,3
+1797878868469,33,Cari Pesanan,200,OK,Baca 1-2,text,true,,15343,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=4525&p=1,31,0,2
+1797878868492,43,Cari Pesanan,200,OK,Baca 1-1,text,true,,15417,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=5674&p=1,40,0,2
+1797878868756,28,Cari Pesanan,200,OK,Baca 1-5,text,true,,5215,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=2639&p=1,26,0,2
+1797878868971,31,Cari Pesanan,200,OK,Baca 1-3,text,true,,5236,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=5157&p=1,29,0,1
+1797878869008,11,Cari Pesanan,200,OK,Baca 1-6,text,true,,5214,197,7,8,http://localhost:8000/pesanan.php?id_pelanggan=927&p=1,9,0,2
+1797878869283,30,Cari Pesanan,200,OK,Baca 1-4,text,true,,15417,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=7284&p=1,27,0,2
+1797878869548,33,Cari Pesanan,200,OK,Baca 1-7,text,true,,15417,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=9709&p=1,30,0,3
+1797878870301,11,Cari Pesanan,200,OK,Baca 1-1,text,true,,15417,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=6547&p=1,8,0,3
+1797878870322,10,Cari Pesanan,200,OK,Baca 1-2,text,true,,15343,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=1308&p=1,8,0,2
+1797878870401,6,Buka Checkout,200,OK,Tulis 2-1,text,true,,1920,177,1,8,http://localhost:8000/checkout.php,5,0,2
+1797878870401,6,Buka Checkout,200,OK,Tulis 2-1,text,true,,1920,177,1,8,http://localhost:8000/checkout.php,5,0,2
+1797878870633,10,Cari Pesanan,200,OK,Baca 1-6,text,true,,5215,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=7157&p=1,7,0,1
+1797878870756,26,Cari Pesanan,200,OK,Baca 1-7,text,true,,15417,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=8682&p=1,23,0,2
+1797878871023,11,Cari Pesanan,200,OK,Baca 1-4,text,true,,15417,198,7,8,http://localhost:8000/pesanan.php?id_pelanggan=2750&p=1,9,0,2
+1797878871147,28,Cari Pesanan,200,OK,Baca 1-5,text,true,,5215,198,6,7,http://localhost:8000/pesanan.php?id_pelanggan=7975&p=1,27,0,2
+1797878871378,11,Cari Pesanan,200,OK,Baca 1-3,text,true,,5236,198,5,6,http://localhost:8000/pesanan.php?id_pelanggan=4342&p=1,8,0,2
+1797878872286,11,Cari Pesanan,200,OK,Baca 1-1,text,true,,15417,198,5,6,http://localhost:8000/pesanan.php?id_pelanggan=4620&p=1,8,0,2
+1797878872397,10,Cari Pesanan,200,OK,Baca 1-2,text,true,,15343,198,4,5,http://localhost:8000/pesanan.php?id_pelanggan=4499&p=1,7,0,2
+1797878872688,38,Checkout,200,OK,Tulis 2-1,text,true,,1983,356,1,4,http://localhost:8000/checkout.php,36,0,2
+1797878872688,38,Checkout,200,OK,Tulis 2-1,text,true,,1983,356,1,4,http://localhost:8000/checkout.php,36,0,2
+1797878872746,24,Cari Pesanan,200,OK,Baca 1-6,text,true,,5215,198,3,3,http://localhost:8000/pesanan.php?id_pelanggan=5360&p=1,20,0,4
+1797878872853,12,Cari Pesanan,200,OK,Baca 1-3,text,true,,5234,196,2,2,http://localhost:8000/pesanan.php?id_pelanggan=43&p=1,9,0,2
+1797878873587,12,Cari Pesanan,200,OK,Baca 1-7,text,true,,15417,198,1,1,http://localhost:8000/pesanan.php?id_pelanggan=5831&p=1,9,0,3
